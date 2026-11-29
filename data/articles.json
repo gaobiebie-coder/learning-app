@@ -1,6 +1,20 @@
 {
- "updated": "2026-11-28 03:53 UTC",
+ "updated": "2026-11-29 03:02 UTC",
  "articles": [
+  {
+   "title": "Checks and Balance newsletter: How GTA helped build the AI revolution",
+   "summary": "John Prideaux, our executive editor, on the unlikely origins of America’s technological supremacy",
+   "link": "https://www.economist.com/united-states/2026/11/28/checks-and-balance-newsletter-how-gta-helped-build-the-ai-revolution",
+   "section": "美国",
+   "date": "2026-11-28"
+  },
+  {
+   "title": "Plot Twist newsletter: What the year’s best books (and bestsellers) reveal",
+   "summary": "Alexandra Suich Bass, our culture editor, notes how hard it is to anticipate what will sell well",
+   "link": "https://www.economist.com/culture/2026/11/28/plot-twist-newsletter-what-the-years-best-books-and-bestsellers-reveal",
+   "section": "文化",
+   "date": "2026-11-28"
+  },
   {
    "title": "How much cardio exercise is too much?",
    "summary": "Overdoing it can affect your heart, but doesn’t seem to kill you",
@@ -405,20 +419,6 @@
    "summary": "A newish government must fix the country’s banks",
    "link": "https://www.economist.com/leaders/2026/11/19/bangladesh-an-underappreciated-success-faces-an-economic-crisis",
    "section": "社论",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "Deeper collusion between hostile powers threatens the West",
-   "summary": "China, Russia, Iran and North Korea are bent on making a world safe for autocrats",
-   "link": "https://www.economist.com/leaders/2026/11/19/deeper-collusion-between-hostile-powers-threatens-the-west",
-   "section": "社论",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "How China continues to evade America’s tech-export rules",
-   "summary": "And is also developing a semiconductor industry to render them moot",
-   "link": "https://www.economist.com/briefing/2026/11/19/how-china-continues-to-evade-americas-tech-export-rules",
-   "section": "深度报道",
    "date": "2026-11-19"
   }
  ]
