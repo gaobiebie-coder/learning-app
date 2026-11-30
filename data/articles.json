@@ -1,6 +1,48 @@
 {
- "updated": "2026-11-29 03:02 UTC",
+ "updated": "2026-11-30 03:26 UTC",
  "articles": [
+  {
+   "title": "America is snatching many of Europe’s best founders",
+   "summary": "To produce more unicorns, the old continent needs to convince its entrepreneurs to stay",
+   "link": "https://www.economist.com/business/2026/11/29/america-is-snatching-many-of-europes-best-founders",
+   "section": "商业",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "The first skirmish over the Democrats’ future",
+   "summary": "Chris Van Hollen’s challenge to Chuck Schumer is about more than who leads the Senate",
+   "link": "https://www.economist.com/united-states/2026/11/29/the-first-skirmish-over-the-democrats-future",
+   "section": "美国",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Spanish voters eject Pedro Sánchez from power",
+   "summary": "With a massive turnout, Spain becomes the latest European country to swing right",
+   "link": "https://www.economist.com/europe/2026/11/29/spanish-voters-eject-pedro-sanchez-from-power",
+   "section": "欧洲",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Taiwan’s ruling party gains ground in local elections",
+   "summary": "And a reverse for the opposition, which favours closer links with China",
+   "link": "https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-ground-in-local-elections",
+   "section": "亚洲",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "The Romanisation of Hindi",
+   "summary": "Language is an emotional issue. Script is mostly about convenience",
+   "link": "https://www.economist.com/asia/2026/11/29/the-romanisation-of-hindi",
+   "section": "亚洲",
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Why El Niño spells famine for the Horn of Africa",
+   "summary": "Climate, conflict and callousness are pushing the region towards disaster",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/11/29/why-el-nino-spells-famine-for-the-horn-of-africa",
+   "section": "中东与非洲",
+   "date": "2026-11-29"
+  },
   {
    "title": "Checks and Balance newsletter: How GTA helped build the AI revolution",
    "summary": "John Prideaux, our executive editor, on the unlikely origins of America’s technological supremacy",
@@ -378,48 +420,6 @@
    "link": "https://www.economist.com/international/2026/11/22/the-messy-breakdown-of-the-uns-climate-conference",
    "section": "国际",
    "date": "2026-11-22"
-  },
-  {
-   "title": "Checks and Balance newsletter: The crowded field for 2028",
-   "summary": "Charlotte Howard, our US editor, on how presidential hopefuls are trying to stand out",
-   "link": "https://www.economist.com/united-states/2026/11/21/checks-and-balance-newsletter-the-crowded-field-for-2028",
-   "section": "美国",
-   "date": "2026-11-21"
-  },
-  {
-   "title": "AI has conquered mathematics’ greatest challenge",
-   "summary": "The Riemann hypothesis has fallen. Where does mathematics, and AI, go from here?",
-   "link": "https://www.economist.com/science-and-technology/2026/11/20/ai-has-conquered-mathematics-greatest-challenge",
-   "section": "科技",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "Are some salts healthier than others?",
-   "summary": "The claim has more than a grain of truth",
-   "link": "https://www.economist.com/science-and-technology/2026/11/20/are-some-salts-healthier-than-others",
-   "section": "科技",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "America’s neglect of global science is backfiring",
-   "summary": "The Trump administration’s reforms have overcorrected for past mistakes",
-   "link": "https://www.economist.com/leaders/2026/11/19/americas-neglect-of-global-science-is-backfiring",
-   "section": "社论",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "Can Britannia rule the waves again?",
-   "summary": "A risky bet that could transform the nature of sea power",
-   "link": "https://www.economist.com/leaders/2026/11/19/can-britannia-rule-the-waves-again",
-   "section": "社论",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "Bangladesh, an underappreciated success, faces an economic crisis",
-   "summary": "A newish government must fix the country’s banks",
-   "link": "https://www.economist.com/leaders/2026/11/19/bangladesh-an-underappreciated-success-faces-an-economic-crisis",
-   "section": "社论",
-   "date": "2026-11-19"
   }
  ]
 }
