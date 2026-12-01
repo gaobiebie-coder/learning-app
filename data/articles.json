@@ -1,6 +1,55 @@
 {
- "updated": "2026-11-30 03:26 UTC",
+ "updated": "2026-12-01 10:54 UTC",
  "articles": [
+  {
+   "title": "Spain’s election shows how bad housing policy poisons politics",
+   "summary": "Pedro Sánchez lost because he welcomed immigrants but did not let anyone build homes for them",
+   "link": "https://www.economist.com/leaders/2026/11/30/spains-election-shows-how-bad-housing-policy-poisons-politics",
+   "section": "社论",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Bartleby newsletter: Your best manager",
+   "summary": "Andrew Palmer, Bartleby columnist, rounds up readers’ emails about their best bosses",
+   "link": "https://www.economist.com/business/2026/11/30/bartleby-newsletter-your-best-manager",
+   "section": "商业",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Watermarking AI-generated text is getting easier",
+   "summary": "But tech companies are proving reluctant to sign their output",
+   "link": "https://www.economist.com/science-and-technology/2026/11/30/watermarking-ai-generated-text-is-getting-easier",
+   "section": "科技",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Xi Jinping’s purges unnerve officials and puzzle everyone else",
+   "summary": "Rumours fill the silence after the toppling of Shanghai’s party chief",
+   "link": "https://www.economist.com/china/2026/11/30/xi-jinpings-purges-unnerve-officials-and-puzzle-everyone-else",
+   "section": "中国",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "China’s AI entrepreneurs are trying to leave the country",
+   "summary": "Like America, it is having trouble keeping its most advanced technology at home",
+   "link": "https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country",
+   "section": "中国",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Binyamin Netanyahu is determined to cling to power",
+   "summary": "He is ready to threaten more war with Iran to do so",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/11/30/binyamin-netanyahu-is-determined-to-cling-to-power",
+   "section": "中东与非洲",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Why kids love (and parents hate) “Dog Man”",
+   "summary": "Dav Pilkey’s canine creation is filthy but fun",
+   "link": "https://www.economist.com/culture/2026/11/30/why-kids-love-and-parents-hate-dog-man",
+   "section": "文化",
+   "date": "2026-11-30"
+  },
   {
    "title": "America is snatching many of Europe’s best founders",
    "summary": "To produce more unicorns, the old continent needs to convince its entrepreneurs to stay",
@@ -37,9 +86,9 @@
    "date": "2026-11-29"
   },
   {
-   "title": "Why El Niño spells famine for the Horn of Africa",
+   "title": "Famine may strike four countries in the Horn of Africa all at once",
    "summary": "Climate, conflict and callousness are pushing the region towards disaster",
-   "link": "https://www.economist.com/middle-east-and-africa/2026/11/29/why-el-nino-spells-famine-for-the-horn-of-africa",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/11/29/famine-may-strike-four-countries-in-the-horn-of-africa-all-at-once",
    "section": "中东与非洲",
    "date": "2026-11-29"
   },
@@ -371,55 +420,6 @@
    "link": "https://www.economist.com/china/2026/11/23/does-a-crummy-economy-threaten-chinas-social-contract",
    "section": "中国",
    "date": "2026-11-23"
-  },
-  {
-   "title": "The world’s back office aims to become a “deep-tech” powerhouse",
-   "summary": "Why Bangalore’s next reincarnation depends on the government in Delhi",
-   "link": "https://www.economist.com/asia/2026/11/23/the-worlds-back-office-aims-to-become-a-deep-tech-powerhouse",
-   "section": "亚洲",
-   "date": "2026-11-23"
-  },
-  {
-   "title": "The unlikely winner from war in the Gulf",
-   "summary": "Amid the conflict, one Middle Eastern country is enjoying a fragile economic boom",
-   "link": "https://www.economist.com/middle-east-and-africa/2026/11/23/the-unlikely-winner-from-war-in-the-gulf",
-   "section": "中东与非洲",
-   "date": "2026-11-23"
-  },
-  {
-   "title": "Johnny Depp is back as Scrooge, patron saint of second chances",
-   "summary": "The churlish, cherished miser is the ghost of Christmas past, present and future",
-   "link": "https://www.economist.com/culture/2026/11/23/johnny-depp-is-back-as-scrooge-patron-saint-of-second-chances",
-   "section": "文化",
-   "date": "2026-11-23"
-  },
-  {
-   "title": "Democrats will struggle with a state-level revolution",
-   "summary": "Reversing Republican policies is harder than it looks",
-   "link": "https://www.economist.com/united-states/2026/11/22/democrats-will-struggle-with-a-state-level-revolution",
-   "section": "美国",
-   "date": "2026-11-22"
-  },
-  {
-   "title": "Spain’s election will be a referendum on Pedro Sánchez",
-   "summary": "Despite a booming economy Spaniards are feeling discontented",
-   "link": "https://www.economist.com/europe/2026/11/22/spains-election-will-be-a-referendum-on-pedro-sanchez",
-   "section": "欧洲",
-   "date": "2026-11-22"
-  },
-  {
-   "title": "The Gandhi dynasty suffers for India",
-   "summary": "And India suffers the Gandhi dynasty",
-   "link": "https://www.economist.com/asia/2026/11/22/the-gandhi-dynasty-suffers-for-india",
-   "section": "亚洲",
-   "date": "2026-11-22"
-  },
-  {
-   "title": "The messy breakdown of the UN’s climate conference",
-   "summary": "The parties could not even agree on whether to mention fossil fuels in the summary text",
-   "link": "https://www.economist.com/international/2026/11/22/the-messy-breakdown-of-the-uns-climate-conference",
-   "section": "国际",
-   "date": "2026-11-22"
   }
  ]
 }
