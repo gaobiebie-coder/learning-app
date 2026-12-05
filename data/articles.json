@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-04 11:03 UTC",
+ "updated": "2026-12-05 03:38 UTC",
  "articles": [
+  {
+   "title": "Can ultra-processed foods be healthy?",
+   "summary": "A new definition from the American government clarifies how",
+   "link": "https://www.economist.com/science-and-technology/2026/12/04/can-ultra-processed-foods-be-healthy",
+   "section": "科技",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Well Informed newsletter: examining the “extreme exercise hypothesis”",
+   "summary": "Everyone agrees that exercise is good for you. But Tim Cross, our senior science writer, asks whether you can overdo it",
+   "link": "https://www.economist.com/science-and-technology/2026/12/04/well-informed-newsletter-examining-the-extreme-exercise-hypothesis",
+   "section": "科技",
+   "date": "2026-12-04"
+  },
   {
    "title": "If Europe does not treat startups better, it will lose more to America",
    "summary": "Watering down wise reforms is an act of self-harm",
@@ -9,9 +23,9 @@
    "date": "2026-12-03"
   },
   {
-   "title": "When China makes everything",
-   "summary": "Other countries must reduce the risks of dependency on an adversary",
-   "link": "https://www.economist.com/leaders/2026/12/03/when-china-makes-everything",
+   "title": "Why the world’s democracies must out-manufacture China",
+   "summary": "Other countries can reduce their vulnerability",
+   "link": "https://www.economist.com/leaders/2026/12/03/why-the-worlds-democracies-must-out-manufacture-china",
    "section": "社论",
    "date": "2026-12-03"
   },
@@ -405,20 +419,6 @@
    "summary": "With a massive turnout, Spain becomes the latest European country to swing right",
    "link": "https://www.economist.com/europe/2026/11/29/spanish-voters-eject-pedro-sanchez-from-power",
    "section": "欧洲",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Taiwan’s ruling party gains in local elections",
-   "summary": "A reverse for the opposition, which favours closer cross-Strait links",
-   "link": "https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-in-local-elections",
-   "section": "亚洲",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "The Romanisation of Hindi",
-   "summary": "Language is an emotional issue. Script is mostly about convenience",
-   "link": "https://www.economist.com/asia/2026/11/29/the-romanisation-of-hindi",
-   "section": "亚洲",
    "date": "2026-11-29"
   }
  ]
