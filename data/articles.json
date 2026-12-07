@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-06 03:14 UTC",
+ "updated": "2026-12-07 03:29 UTC",
  "articles": [
+  {
+   "title": "China’s mighty oil majors have had a rollercoaster year",
+   "summary": "PetroChina and Sinopec are now riding high. But can it last?",
+   "link": "https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year",
+   "section": "商业",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Americans, anxious about costs, are spending as if they aren’t",
+   "summary": "Consumers say living standards were better in the past. Their choices suggest something different",
+   "link": "https://www.economist.com/united-states/2026/12/06/americans-anxious-about-costs-are-spending-as-if-they-arent",
+   "section": "美国",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Why a President Marine Le Pen could cripple the EU",
+   "summary": "The leader of France’s populist right thinks Europe is a tool of Germany",
+   "link": "https://www.economist.com/europe/2026/12/06/why-a-president-marine-le-pen-could-cripple-the-eu",
+   "section": "欧洲",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "India’s lawmakers have just made things worse",
+   "summary": "An overhaul of parliament will weaken the country’s democracy",
+   "link": "https://www.economist.com/asia/2026/12/06/indias-lawmakers-have-just-made-things-worse",
+   "section": "亚洲",
+   "date": "2026-12-06"
+  },
   {
    "title": "Checks and Balance newsletter: Congress has stirred to life",
    "summary": "Charlotte Howard, our US editor, on how the past week marked a rare show of assertiveness on Capitol Hill",
@@ -392,34 +420,6 @@
    "link": "https://www.economist.com/china/2026/11/30/xi-jinpings-purges-unnerve-officials-and-puzzle-everyone-else",
    "section": "中国",
    "date": "2026-11-30"
-  },
-  {
-   "title": "China’s AI entrepreneurs are trying to leave the country",
-   "summary": "Like America, it is having trouble keeping its most advanced technology at home",
-   "link": "https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country",
-   "section": "中国",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Gadi Eisenkot is edging closer to power",
-   "summary": "Binyamin Netanyahu is ready to threaten more war with Iran to stop him",
-   "link": "https://www.economist.com/middle-east-and-africa/2026/11/30/gadi-eisenkot-is-edging-closer-to-power",
-   "section": "中东与非洲",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Why kids love (and parents hate) “Dog Man”",
-   "summary": "Dav Pilkey’s canine creation is filthy but fun",
-   "link": "https://www.economist.com/culture/2026/11/30/why-kids-love-and-parents-hate-dog-man",
-   "section": "文化",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "America is snatching many of Europe’s best founders",
-   "summary": "To produce more unicorns, the old continent needs to convince its entrepreneurs to stay",
-   "link": "https://www.economist.com/business/2026/11/29/america-is-snatching-many-of-europes-best-founders",
-   "section": "商业",
-   "date": "2026-11-29"
   }
  ]
 }
