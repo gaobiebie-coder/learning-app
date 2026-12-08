@@ -1,10 +1,59 @@
 {
- "updated": "2026-12-07 03:29 UTC",
+ "updated": "2026-12-08 07:40 UTC",
  "articles": [
   {
-   "title": "China’s mighty oil majors have had a rollercoaster year",
-   "summary": "PetroChina and Sinopec are now riding high. But can it last?",
-   "link": "https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year",
+   "title": "Bartleby newsletter: Agents are even more irritating than people",
+   "summary": "Andrew Palmer, our Bartleby columnist, on the role of AI in justice and management",
+   "link": "https://www.economist.com/business/2026/12/07/bartleby-newsletter-agents-are-even-more-irritating-than-people",
+   "section": "商业",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "The Climate Issue newsletter: The greatest geoscientific show on Earth",
+   "summary": "Oliver Morton, our planetary-affairs editor, at the annual gathering of the American Geophysical Union",
+   "link": "https://www.economist.com/science-and-technology/2026/12/07/the-climate-issue-newsletter-the-greatest-geoscientific-show-on-earth",
+   "section": "科技",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "China is opening up to the world, 30 days at a time",
+   "summary": "Visa-free travel is boosting tourism and, China hopes, its image",
+   "link": "https://www.economist.com/china/2026/12/07/china-is-opening-up-to-the-world-30-days-at-a-time",
+   "section": "中国",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Café Europa newsletter: Kyiv, Hanoi and Europe’s soul",
+   "summary": "Matt Steinglass, our Europe editor, on the destruction of the European city",
+   "link": "https://www.economist.com/europe/2026/12/07/cafe-europa-newsletter-kyiv-hanoi-and-europes-soul",
+   "section": "欧洲",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "K-Pop diplomacy: how Japan and South Korea are becoming friends",
+   "summary": "Menacing neighbours, an unreliable ally, and generational change explain the new warmth",
+   "link": "https://www.economist.com/asia/2026/12/07/k-pop-diplomacy-how-japan-and-south-korea-are-becoming-friends",
+   "section": "亚洲",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Gadi Eisenkot’s bid to form Israel’s government is a gamble",
+   "summary": "After weeks of coalition talks, he has a narrow path to power",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/07/gadi-eisenkots-bid-to-form-israels-government-is-a-gamble",
+   "section": "中东与非洲",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Letterboxd has transformed how people watch movies",
+   "summary": "Now the review-sharing app has a new owner in the New York Times",
+   "link": "https://www.economist.com/culture/2026/12/07/letterboxd-has-transformed-how-people-watch-movies",
+   "section": "文化",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "China’s oil giants are winning big from the Gulf crisis",
+   "summary": "But it could cause lasting troubles",
+   "link": "https://www.economist.com/business/2026/12/06/chinas-oil-giants-are-winning-big-from-the-gulf-crisis",
    "section": "商业",
    "date": "2026-12-06"
   },
@@ -371,55 +420,6 @@
    "link": "https://www.economist.com/europe/2026/12/01/could-europe-go-soft-on-ukraine",
    "section": "欧洲",
    "date": "2026-12-01"
-  },
-  {
-   "title": "China fears being caught in the crossfire of American politics",
-   "summary": "A backlash against AI in America will hurt China, too",
-   "link": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics",
-   "section": "国际",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Michael Caine’s five best performances",
-   "summary": "We look back at a British icon",
-   "link": "https://www.economist.com/culture/2026/12/01/michael-caines-five-best-performances",
-   "section": "文化",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "And The Economist’s word of the year for 2026 is...",
-   "summary": "Fit for an age of extremes",
-   "link": "https://www.economist.com/culture/2026/12/01/and-the-economists-word-of-the-year-for-2026-is",
-   "section": "文化",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Spain’s election shows how bad housing policy poisons politics",
-   "summary": "Pedro Sánchez lost because he welcomed immigrants but did not let anyone build homes for them",
-   "link": "https://www.economist.com/leaders/2026/11/30/spains-election-shows-how-bad-housing-policy-poisons-politics",
-   "section": "社论",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Bartleby newsletter: Your best manager",
-   "summary": "Andrew Palmer, Bartleby columnist, rounds up readers’ emails about their best bosses",
-   "link": "https://www.economist.com/business/2026/11/30/bartleby-newsletter-your-best-manager",
-   "section": "商业",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Watermarking AI-generated text is getting easier",
-   "summary": "But tech companies are proving reluctant to sign their output",
-   "link": "https://www.economist.com/science-and-technology/2026/11/30/watermarking-ai-generated-text-is-getting-easier",
-   "section": "科技",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Xi Jinping’s purges unnerve officials and puzzle everyone else",
-   "summary": "Rumours fill the silence after the toppling of Shanghai’s party chief",
-   "link": "https://www.economist.com/china/2026/11/30/xi-jinpings-purges-unnerve-officials-and-puzzle-everyone-else",
-   "section": "中国",
-   "date": "2026-11-30"
   }
  ]
 }
