@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-08 07:40 UTC",
+ "updated": "2026-12-09 06:44 UTC",
  "articles": [
+  {
+   "title": "A modest proposal for an immodest president",
+   "summary": "How to misappropriate money and defile America’s capital",
+   "link": "https://www.economist.com/leaders/2026/12/08/a-modest-proposal-for-an-immodest-president",
+   "section": "社论",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Can a rudderless Substack thrive in the AI era?",
+   "summary": "New creators are struggling to break through",
+   "link": "https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era",
+   "section": "商业",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Reforms are making China’s courts more just. AI is helping, too",
+   "summary": "But the legal system offers little protection to those who cross the Communist Party",
+   "link": "https://www.economist.com/china/2026/12/08/reforms-are-making-chinas-courts-more-just-ai-is-helping-too",
+   "section": "中国",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "The AfD is turning German politics upside-down",
+   "summary": "Its capture of power in Saxony-Anhalt marks a turning point in the country’s history",
+   "link": "https://www.economist.com/europe/2026/12/08/the-afd-is-turning-german-politics-upside-down",
+   "section": "欧洲",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Analysing Africa newsletter: Has Abiy Ahmed staged a constitutional power-grab?",
+   "summary": "Tom Gardner, our Africa correspondent, on the prime minister’s sweeping reforms",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/08/analysing-africa-newsletter-has-abiy-ahmed-staged-a-constitutional-power-grab",
+   "section": "中东与非洲",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Gulf allies are angry with Donald Trump and Democrats alike",
+   "summary": "They are furious with America, but also fear abandonment",
+   "link": "https://www.economist.com/international/2026/12/08/gulf-allies-are-angry-with-donald-trump-and-democrats-alike",
+   "section": "国际",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "The War Room newsletter: Encode the laws of war into killer robots",
+   "summary": "Kenneth Cukier, our deputy executive editor, makes the case for humane autonomous weapons",
+   "link": "https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots",
+   "section": "国际",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "The price of Princess Diana’s revenge",
+   "summary": "One of the most famous dresses in history heads to auction",
+   "link": "https://www.economist.com/culture/2026/12/08/the-price-of-princess-dianas-revenge",
+   "section": "文化",
+   "date": "2026-12-08"
+  },
   {
    "title": "Bartleby newsletter: Agents are even more irritating than people",
    "summary": "Andrew Palmer, our Bartleby columnist, on the role of AI in justice and management",
@@ -364,62 +420,6 @@
    "link": "https://www.economist.com/science-and-technology/2026/12/02/what-makes-eggshells-easier-to-break-from-the-inside-than-the-outside",
    "section": "科技",
    "date": "2026-12-02"
-  },
-  {
-   "title": "Kim Jong Un wants China’s blessing of North Korea’s nukes",
-   "summary": "That matters more than rekindling his bromance with Donald Trump",
-   "link": "https://www.economist.com/china/2026/12/02/kim-jong-un-wants-chinas-blessing-of-north-koreas-nukes",
-   "section": "中国",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "The Democrats’ plans to help Ukraine",
-   "summary": "Expect bills, investigations and setbacks",
-   "link": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
-   "section": "美国",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "The world’s least likely AI champion",
-   "summary": "A central Asian country betting on AI-fuelled governance",
-   "link": "https://www.economist.com/asia/2026/12/02/the-worlds-least-likely-ai-champion",
-   "section": "亚洲",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Middle East Dispatch newsletter: Taking the Palestinian-Israeli pulse",
-   "summary": "Anshel Pfeffer, our Israel correspondent, looks at what polling reveals about the diversity of opinions on each side",
-   "link": "https://www.economist.com/middle-east-and-africa/2026/12/02/middle-east-dispatch-newsletter-taking-the-palestinian-israeli-pulse",
-   "section": "中东与非洲",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "America’s new chip controls will hit China’s AI industry hard",
-   "summary": "But their effect will be temporary",
-   "link": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
-   "section": "商业",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Artificial intelligence is coming for cryptography",
-   "summary": "American tech giants urge companies to adopt new-generation encryption",
-   "link": "https://www.economist.com/science-and-technology/2026/12/01/artificial-intelligence-is-coming-for-cryptography",
-   "section": "科技",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "The War Room newsletter: China’s shifting nuclear strategy",
-   "summary": "Alex Turner, our defence editor, looks at why China is adding tactical nukes to its arsenal",
-   "link": "https://www.economist.com/china/2026/12/01/the-war-room-newsletter-chinas-shifting-nuclear-strategy",
-   "section": "中国",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Could Europe go soft on Ukraine?",
-   "summary": "Most governments remain robust, but some voters are wobbling",
-   "link": "https://www.economist.com/europe/2026/12/01/could-europe-go-soft-on-ukraine",
-   "section": "欧洲",
-   "date": "2026-12-01"
   }
  ]
 }
