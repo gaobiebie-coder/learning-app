@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-09 06:44 UTC",
+ "updated": "2026-12-10 10:22 UTC",
  "articles": [
+  {
+   "title": "How Putin’s war is wrecking Russia",
+   "summary": "In trying to destroy Ukraine, Russia’s despot has gravely wounded his own country",
+   "link": "https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia",
+   "section": "社论",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Gadi Eisenkot has a bulging intray",
+   "summary": "The incoming prime minister has a different tone. How will he govern?",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/10/gadi-eisenkot-has-a-bulging-intray",
+   "section": "中东与非洲",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "America needs more Buffett, less bitcoin",
+   "summary": "The case for financial paternalism",
+   "link": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
+   "section": "商业",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Should America steal technology from foreign firms?",
+   "summary": "Its spooks are gathering intelligence to help its businesses compete with China",
+   "link": "https://www.economist.com/business/2026/12/09/should-america-steal-technology-from-foreign-firms",
+   "section": "商业",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "America’s packaging giant is back in its box",
+   "summary": "International Paper’s decision to focus on its home market is a sensible one",
+   "link": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
+   "section": "商业",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "People prefer films that mirror their personalities",
+   "summary": "Romcom fans come out well",
+   "link": "https://www.economist.com/science-and-technology/2026/12/09/people-prefer-films-that-mirror-their-personalities",
+   "section": "科技",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "NASA’s new pictures are as important as they are beautiful",
+   "summary": "Data from a new telescope will be one of the great astronomical resources",
+   "link": "https://www.economist.com/science-and-technology/2026/12/09/nasas-new-pictures-are-as-important-as-they-are-beautiful",
+   "section": "科技",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Why Karachi, one of the world’s least liveable cities, keeps growing",
+   "summary": "Despite abysmal governance, Pakistan’s teeming megacity absorbs young masses",
+   "link": "https://www.economist.com/asia/2026/12/09/why-karachi-one-of-the-worlds-least-liveable-cities-keeps-growing",
+   "section": "亚洲",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Middle East Dispatch newsletter: The quandary facing Gulf leaders",
+   "summary": "Gregg Carlstrom, our Middle East correspondent, looks at the gap between public rhetoric and private sentiment in the region",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/09/middle-east-dispatch-newsletter-the-quandary-facing-gulf-leaders",
+   "section": "中东与非洲",
+   "date": "2026-12-09"
+  },
   {
    "title": "A modest proposal for an immodest president",
    "summary": "How to misappropriate money and defile America’s capital",
@@ -52,7 +115,7 @@
   },
   {
    "title": "The price of Princess Diana’s revenge",
-   "summary": "One of the most famous dresses in history heads to auction",
+   "summary": "One of the most famous dresses in history has broken an auction record",
    "link": "https://www.economist.com/culture/2026/12/08/the-price-of-princess-dianas-revenge",
    "section": "文化",
    "date": "2026-12-08"
@@ -357,69 +420,6 @@
    "link": "https://www.economist.com/culture/2026/12/03/the-best-tv-series-of-2026",
    "section": "文化",
    "date": "2026-12-03"
-  },
-  {
-   "title": "The contradictions of Mario Vargas Llosa",
-   "summary": "A new biography is revealing about the novelist’s life and work, but wrongheaded about his politics",
-   "link": "https://www.economist.com/culture/2026/12/03/the-contradictions-of-mario-vargas-llosa",
-   "section": "文化",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "A father of international relations is as relevant today as ever",
-   "summary": "A new book looking at Hans Morgenthau’s life and legacy is timely",
-   "link": "https://www.economist.com/culture/2026/12/03/a-father-of-international-relations-is-as-relevant-today-as-ever",
-   "section": "文化",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Should you consider checking yourself into tech rehab?",
-   "summary": "Centres to treat online addictions are becoming more popular. Here is what really happens on the inside",
-   "link": "https://www.economist.com/culture/2026/12/03/should-you-consider-checking-yourself-into-tech-rehab",
-   "section": "文化",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Does the world really need another “Pride and Prejudice”?",
-   "summary": "Actually, yes. It does",
-   "link": "https://www.economist.com/culture/2026/12/03/does-the-world-really-need-another-pride-and-prejudice",
-   "section": "文化",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Get a move on, Gadi Eisenkot",
-   "summary": "Israel needs a new government—and fast",
-   "link": "https://www.economist.com/leaders/2026/12/02/get-a-move-on-gadi-eisenkot",
-   "section": "社论",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Leopold Aschenbrenner’s letter is wacky—and important",
-   "summary": "It encapsulates the diverging views of Silicon Valley and Wall Street",
-   "link": "https://www.economist.com/business/2026/12/02/leopold-aschenbrenners-letter-is-wacky-and-important",
-   "section": "商业",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Not all America’s new chip curbs are well-advised",
-   "summary": "The MATCH Act will do unnecessary harm to companies such as ASML",
-   "link": "https://www.economist.com/business/2026/12/02/not-all-americas-new-chip-curbs-are-well-advised",
-   "section": "商业",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Companies are trialling ways to refill vehicles’ batteries as they drive",
-   "summary": "It is the latest incarnation of an old idea",
-   "link": "https://www.economist.com/science-and-technology/2026/12/02/companies-are-trialling-ways-to-refill-vehicles-batteries-as-they-drive",
-   "section": "科技",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "What makes eggshells easier to break from the inside than the outside?",
-   "summary": "Researchers have finally cracked it",
-   "link": "https://www.economist.com/science-and-technology/2026/12/02/what-makes-eggshells-easier-to-break-from-the-inside-than-the-outside",
-   "section": "科技",
-   "date": "2026-12-02"
   }
  ]
 }
