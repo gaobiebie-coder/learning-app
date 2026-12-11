@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-10 10:22 UTC",
+ "updated": "2026-12-11 11:33 UTC",
  "articles": [
+  {
+   "title": "What to do about the increasing risk of war in space",
+   "summary": "The laws of war apply in orbit, too",
+   "link": "https://www.economist.com/leaders/2026/12/10/what-to-do-about-the-increasing-risk-of-war-in-space",
+   "section": "社论",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "How to stave off a cryptographic crisis",
+   "summary": "The world must prepare to replace its encryption methods again and again",
+   "link": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
+   "section": "社论",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "A surprising, welcome shift in China’s justice system",
+   "summary": "Courts are getting fairer, so long as they don’t threaten the party",
+   "link": "https://www.economist.com/leaders/2026/12/10/a-surprising-welcome-shift-in-chinas-justice-system",
+   "section": "社论",
+   "date": "2026-12-10"
+  },
   {
    "title": "How Putin’s war is wrecking Russia",
    "summary": "In trying to destroy Ukraine, Russia’s despot has gravely wounded his own country",
@@ -9,10 +30,206 @@
    "date": "2026-12-10"
   },
   {
+   "title": "Russia is responding to a souring economy with greater repression",
+   "summary": "Maintaining the war machine is hurting civilian businesses",
+   "link": "https://www.economist.com/briefing/2026/12/10/russia-is-responding-to-a-souring-economy-with-greater-repression",
+   "section": "深度报道",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "The danger of giving your boss feedback",
+   "summary": "Lots of managers claim to welcome constructive criticism. Until they get it",
+   "link": "https://www.economist.com/business/2026/12/10/the-danger-of-giving-your-boss-feedback",
+   "section": "商业",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "The boss of Germany’s warship champion has big ambitions",
+   "summary": "Oliver Burkhard wants Europe’s shipyards to scale up—and consolidate",
+   "link": "https://www.economist.com/business/2026/12/10/the-boss-of-germanys-warship-champion-has-big-ambitions",
+   "section": "商业",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "China may have found a new way to steal American AI",
+   "summary": "Providers of training data are under fire for their work with Chinese customers",
+   "link": "https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
+   "section": "商业",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "AI has weakened the cryptography underpinning the digital economy",
+   "summary": "The race to find provably secure alternatives has intensified",
+   "link": "https://www.economist.com/science-and-technology/2026/12/10/ai-has-weakened-the-cryptography-underpinning-the-digital-economy",
+   "section": "科技",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Chinese officials are taking a swing at golf",
+   "summary": "The sport may be too bourgeois for the Communist Party",
+   "link": "https://www.economist.com/china/2026/12/10/chinese-officials-are-taking-a-swing-at-golf",
+   "section": "中国",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "China shelters its universities and their staff from outsiders",
+   "summary": "The costs of a paranoid policy are becoming more apparent",
+   "link": "https://www.economist.com/china/2026/12/10/china-shelters-its-universities-and-their-staff-from-outsiders",
+   "section": "中国",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Why does Congress need to “protect” college sports?",
+   "summary": "America faces worthier challenges than finding new ways to exploit young athletes",
+   "link": "https://www.economist.com/united-states/2026/12/10/why-does-congress-need-to-protect-college-sports",
+   "section": "美国",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Congressional Democrats want to shake up relations with Israel",
+   "summary": "The effects of shifting power in Jerusalem and Washington",
+   "link": "https://www.economist.com/united-states/2026/12/10/congressional-democrats-want-to-shake-up-relations-with-israel",
+   "section": "美国",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Seeking limits on deportations",
+   "summary": "The Supreme Court considers the legality of methods to deter migrants",
+   "link": "https://www.economist.com/united-states/2026/12/10/seeking-limits-on-deportations",
+   "section": "美国",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Hollywood wants a handout from Congress",
+   "summary": "Global film subsidies have become as popular as popcorn",
+   "link": "https://www.economist.com/united-states/2026/12/10/hollywood-wants-a-handout-from-congress",
+   "section": "美国",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "The millionaires v Zohran Mamdani",
+   "summary": "New York’s mayor wants to test the limits of a tax-and-spend agenda",
+   "link": "https://www.economist.com/united-states/2026/12/10/the-millionaires-v-zohran-mamdani",
+   "section": "美国",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Gavin Newsom is a fighter. Is that what America wants?",
+   "summary": "The governor of California must convince his party that his record is a benefit, not a burden",
+   "link": "https://www.economist.com/united-states/2026/12/10/gavin-newsom-is-a-fighter-is-that-what-america-wants",
+   "section": "美国",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "A haven for dissenting Russians is turning against them",
+   "summary": "Nationalists in Latvia are revoking visas for exiled journalists and others",
+   "link": "https://www.economist.com/europe/2026/12/10/a-haven-for-dissenting-russians-is-turning-against-them",
+   "section": "欧洲",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "How to win friends and influence policymakers in Brussels",
+   "summary": "The rise and rise of the influence-peddler",
+   "link": "https://www.economist.com/europe/2026/12/10/how-to-win-friends-and-influence-policymakers-in-brussels",
+   "section": "欧洲",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "To escape wartime angst, Ukrainians go mushroom-picking",
+   "summary": "The calm of the woods offers respite from the blitz, for a while",
+   "link": "https://www.economist.com/europe/2026/12/10/to-escape-wartime-angst-ukrainians-go-mushroom-picking",
+   "section": "欧洲",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "The Irish are turning against immigration",
+   "summary": "Blame a surge of asylum-seekers arriving via Britain",
+   "link": "https://www.economist.com/europe/2026/12/10/the-irish-are-turning-against-immigration",
+   "section": "欧洲",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Essential India newsletter: What ails Indian aviation?",
+   "summary": "Leo Mirani, our Ashoka columnist, on why passenger numbers are dropping and ticket prices rising",
+   "link": "https://www.economist.com/asia/2026/12/10/essential-india-newsletter-what-ails-indian-aviation",
+   "section": "亚洲",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "The Nvidia scandal might be good for South-East Asia",
+   "summary": "Manic data-centre construction was overwhelming regulators",
+   "link": "https://www.economist.com/asia/2026/12/10/the-nvidia-scandal-might-be-good-for-south-east-asia",
+   "section": "亚洲",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "How rural land markets challenge the power of chiefs",
+   "summary": "Africa’s patchwork land law is under pressure",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/10/how-rural-land-markets-challenge-the-power-of-chiefs",
+   "section": "中东与非洲",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "The bus barons who rule the streets of Lagos",
+   "summary": "The union that runs the city’s buses has outsize political influence",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/10/the-bus-barons-who-rule-the-streets-of-lagos",
+   "section": "中东与非洲",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Is Qatar’s soft power going soft?",
+   "summary": "The Gulf’s busiest mediator finds itself short of cash, results and friends in Washington",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/10/is-qatars-soft-power-going-soft",
+   "section": "中东与非洲",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Hizbullah is refusing to give up its arms",
+   "summary": "Protests by its supporters are rocking Beirut",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/10/hizbullah-is-refusing-to-give-up-its-arms",
+   "section": "中东与非洲",
+   "date": "2026-12-10"
+  },
+  {
    "title": "Gadi Eisenkot has a bulging intray",
    "summary": "The incoming prime minister has a different tone. How will he govern?",
    "link": "https://www.economist.com/middle-east-and-africa/2026/12/10/gadi-eisenkot-has-a-bulging-intray",
    "section": "中东与非洲",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Space: The final frontier of war",
+   "summary": "Countries are taking up arms in space",
+   "link": "https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war",
+   "section": "国际",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "What the biggest and newest Guggenheim reveals",
+   "summary": "Art museums are brands as well as buildings",
+   "link": "https://www.economist.com/culture/2026/12/10/what-the-biggest-and-newest-guggenheim-reveals",
+   "section": "文化",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "The best films of 2026, as picked by The Economist",
+   "summary": "Sheep and soldiers, chefs and CIA agents starred in the best movies of the year",
+   "link": "https://www.economist.com/culture/2026/12/10/the-best-films-of-2026-as-picked-by-the-economist",
+   "section": "文化",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Why J.R.R. Tolkien never goes out of date",
+   "summary": "So long as power corrupts, evil rings will seem relevant",
+   "link": "https://www.economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+   "section": "文化",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Where can you find the world’s most underrated museum?",
+   "summary": "One of the largest collections of Van Goghs is tucked in a forest. It’s worth the trek",
+   "link": "https://www.economist.com/culture/2026/12/10/where-can-you-find-the-worlds-most-underrated-museum",
+   "section": "文化",
    "date": "2026-12-10"
   },
   {
@@ -33,6 +250,13 @@
    "title": "America’s packaging giant is back in its box",
    "summary": "International Paper’s decision to focus on its home market is a sensible one",
    "link": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
+   "section": "商业",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "The Economist Pro newsletter: Will China take all manufacturing?",
+   "summary": "“A transformation has occurred in the past 15 years and there is little sign of it stopping,” writes Kenneth Cukier, our deputy executive editor",
+   "link": "https://www.economist.com/business/2026/12/09/the-economist-pro-newsletter-will-china-take-all-manufacturing",
    "section": "商业",
    "date": "2026-12-09"
   },
@@ -66,7 +290,7 @@
   },
   {
    "title": "A modest proposal for an immodest president",
-   "summary": "How to misappropriate money and defile America’s capital",
+   "summary": "How to raise loads of money to beautify America",
    "link": "https://www.economist.com/leaders/2026/12/08/a-modest-proposal-for-an-immodest-president",
    "section": "社论",
    "date": "2026-12-08"
@@ -149,9 +373,9 @@
    "date": "2026-12-07"
   },
   {
-   "title": "K-Pop diplomacy: how Japan and South Korea are becoming friends",
+   "title": "K-Pop diplomacy: Japan and South Korea are becoming friends",
    "summary": "Menacing neighbours, an unreliable ally, and generational change explain the new warmth",
-   "link": "https://www.economist.com/asia/2026/12/07/k-pop-diplomacy-how-japan-and-south-korea-are-becoming-friends",
+   "link": "https://www.economist.com/asia/2026/12/07/k-pop-diplomacy-japan-and-south-korea-are-becoming-friends",
    "section": "亚洲",
    "date": "2026-12-07"
   },
@@ -171,7 +395,7 @@
   },
   {
    "title": "China’s oil giants are winning big from the Gulf crisis",
-   "summary": "But it could cause lasting troubles",
+   "summary": "But it could cause them lasting trouble",
    "link": "https://www.economist.com/business/2026/12/06/chinas-oil-giants-are-winning-big-from-the-gulf-crisis",
    "section": "商业",
    "date": "2026-12-06"
@@ -196,230 +420,6 @@
    "link": "https://www.economist.com/asia/2026/12/06/indias-lawmakers-have-just-made-things-worse",
    "section": "亚洲",
    "date": "2026-12-06"
-  },
-  {
-   "title": "Checks and Balance newsletter: Congress has stirred to life",
-   "summary": "Charlotte Howard, our US editor, on how the past week marked a rare show of assertiveness on Capitol Hill",
-   "link": "https://www.economist.com/united-states/2026/12/05/checks-and-balance-newsletter-congress-has-stirred-to-life",
-   "section": "美国",
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Plot Twist newsletter: How to tell the story of a city",
-   "summary": "Rachel Lloyd, our Deputy culture editor, explores how to capture a bustling city in vitrines and wall texts",
-   "link": "https://www.economist.com/culture/2026/12/05/plot-twist-newsletter-how-to-tell-the-story-of-a-city",
-   "section": "文化",
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Can ultra-processed foods be healthy?",
-   "summary": "A new definition from the American government clarifies how",
-   "link": "https://www.economist.com/science-and-technology/2026/12/04/can-ultra-processed-foods-be-healthy",
-   "section": "科技",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Well Informed newsletter: examining the “extreme exercise hypothesis”",
-   "summary": "Everyone agrees that exercise is good for you. But Tim Cross, our senior science writer, asks whether you can overdo it",
-   "link": "https://www.economist.com/science-and-technology/2026/12/04/well-informed-newsletter-examining-the-extreme-exercise-hypothesis",
-   "section": "科技",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "If Europe does not treat startups better, it will lose more to America",
-   "summary": "Watering down wise reforms is an act of self-harm",
-   "link": "https://www.economist.com/leaders/2026/12/03/if-europe-does-not-treat-startups-better-it-will-lose-more-to-america",
-   "section": "社论",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Why the world’s democracies must out-manufacture China",
-   "summary": "Other countries can reduce their vulnerability",
-   "link": "https://www.economist.com/leaders/2026/12/03/why-the-worlds-democracies-must-out-manufacture-china",
-   "section": "社论",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "The world must wake up to the risks of AI and war",
-   "summary": "When everything moves faster, catastrophic errors are harder to avoid",
-   "link": "https://www.economist.com/leaders/2026/12/03/the-world-must-wake-up-to-the-risks-of-ai-and-war",
-   "section": "社论",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "China is defying the laws of economics to manufacture ever more",
-   "summary": "Its share of the world’s factories is likely to grow even higher over the next few years",
-   "link": "https://www.economist.com/interactive/briefing/2026/12/03/china-is-defying-the-laws-of-economics-to-manufacture-ever-more",
-   "section": "深度报道",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Jensen Huang’s testimony raises tricky new questions for Nvidia",
-   "summary": "The tech boss failed to settle lawmakers’ doubts",
-   "link": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia",
-   "section": "商业",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Lessons for boards from Nvidia and Berkshire Hathaway",
-   "summary": "Structure, tenure and liability can all shore up independent-mindedness",
-   "link": "https://www.economist.com/business/2026/12/03/lessons-for-boards-from-nvidia-and-berkshire-hathaway",
-   "section": "商业",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "What Bill Gates expects from AI",
-   "summary": "An interview with Microsoft’s co-founder",
-   "link": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
-   "section": "商业",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Marketers are rethinking advertising for the AI age",
-   "summary": "Silicon Valley is well-placed to cash in",
-   "link": "https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age",
-   "section": "商业",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "China’s local governments rely ever more on arbitrary fines",
-   "summary": "Beijing finds it hard to curb their predatory behaviour",
-   "link": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
-   "section": "中国",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "China’s obsession with celebrity beauty may have gone too far",
-   "summary": "It has created a demand for the unvarnished truth",
-   "link": "https://www.economist.com/china/2026/12/03/chinas-obsession-with-celebrity-beauty-may-have-gone-too-far",
-   "section": "中国",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Donald Trump has some fair points about the Smithsonian",
-   "summary": "But he would rather dictate history than debate it",
-   "link": "https://www.economist.com/united-states/2026/12/03/donald-trump-has-some-fair-points-about-the-smithsonian",
-   "section": "美国",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "The other tech-smuggling scheme",
-   "summary": "A growing number of heists target cargoes of kit for data centres",
-   "link": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
-   "section": "美国",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "An opportunity for Democrats to deliver on affordability",
-   "summary": "Housing offers the party a chance to work with Republicans",
-   "link": "https://www.economist.com/united-states/2026/12/03/an-opportunity-for-democrats-to-deliver-on-affordability",
-   "section": "美国",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Donald Trump’s China policy satisfies neither hawks nor doves",
-   "summary": "The president embraces Xi Jinping but is choking off his companies",
-   "link": "https://www.economist.com/united-states/2026/12/03/donald-trumps-china-policy-satisfies-neither-hawks-nor-doves",
-   "section": "美国",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "For the first time, America’s population is shrinking",
-   "summary": "The country will grapple with a self-inflicted problem",
-   "link": "https://www.economist.com/united-states/2026/12/03/for-the-first-time-americas-population-is-shrinking",
-   "section": "美国",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Russia, failing on the front lines, hits Ukraine’s cities instead",
-   "summary": "Pressure for Ukraine to respond in kind is growing",
-   "link": "https://www.economist.com/europe/2026/12/03/russia-failing-on-the-front-lines-hits-ukraines-cities-instead",
-   "section": "欧洲",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Why EU-bashing nationalists need the EU more than ever",
-   "summary": "The paradox of Euro-populism",
-   "link": "https://www.economist.com/europe/2026/12/03/why-eu-bashing-nationalists-need-the-eu-more-than-ever",
-   "section": "欧洲",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Earn a degree in prison, and you can run for president of Turkey",
-   "summary": "Erdogan’s biggest rival gets around a rule used to disqualify him",
-   "link": "https://www.economist.com/europe/2026/12/03/earn-a-degree-in-prison-and-you-can-run-for-president-of-turkey",
-   "section": "欧洲",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Hungary’s government is off to a decent start",
-   "summary": "But Peter Magyar knows it will only get harder",
-   "link": "https://www.economist.com/europe/2026/12/03/hungarys-government-is-off-to-a-decent-start",
-   "section": "欧洲",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Crypto corruption has had a free hand in Ukraine",
-   "summary": "The country is belatedly regulating the stablecoins its gangsters use",
-   "link": "https://www.economist.com/europe/2026/12/03/crypto-corruption-has-had-a-free-hand-in-ukraine",
-   "section": "欧洲",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Europe is moving right, and Spain is the latest to follow",
-   "summary": "Weary of rail crashes and a housing crisis, Spaniards vote out the Socialists",
-   "link": "https://www.economist.com/europe/2026/12/03/europe-is-moving-right-and-spain-is-the-latest-to-follow",
-   "section": "欧洲",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "The evacuation of a tiny atoll worries China hawks",
-   "summary": "China has long had its eye on an old wartime airfield in Kiribati",
-   "link": "https://www.economist.com/asia/2026/12/03/the-evacuation-of-a-tiny-atoll-worries-china-hawks",
-   "section": "亚洲",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Mongolia’s president resigns—but is not quitting the arena",
-   "summary": "The backdrop is a mining boom",
-   "link": "https://www.economist.com/asia/2026/12/03/mongolias-president-resigns-but-is-not-quitting-the-arena",
-   "section": "亚洲",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Why African wild dogs walk 4,000km",
-   "summary": "The threats facing this endangered species are multiplying",
-   "link": "https://www.economist.com/middle-east-and-africa/2026/12/03/why-african-wild-dogs-walk-4000km",
-   "section": "中东与非洲",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Iran’s market in provocative art is booming",
-   "summary": "Gen Z dares to confront economic crisis and repression",
-   "link": "https://www.economist.com/middle-east-and-africa/2026/12/03/irans-market-in-provocative-art-is-booming",
-   "section": "中东与非洲",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "In search of an ethics of AI on the battlefield",
-   "summary": "Autonomous weapons can co-exist with the laws and mores of war. But will they?",
-   "link": "https://www.economist.com/international/2026/12/03/in-search-of-an-ethics-of-ai-on-the-battlefield",
-   "section": "国际",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "What to watch this week",
-   "summary": "Our recommendations this week go back in time",
-   "link": "https://www.economist.com/culture/2026/12/03/what-to-watch-this-week",
-   "section": "文化",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "The best TV series of 2026",
-   "summary": "The year’s top shows include some familiar titles—and some unexpected ones",
-   "link": "https://www.economist.com/culture/2026/12/03/the-best-tv-series-of-2026",
-   "section": "文化",
-   "date": "2026-12-03"
   }
  ]
 }
