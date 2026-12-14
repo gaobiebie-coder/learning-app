@@ -156,3 +156,82 @@
 .plc-day .d b { font-weight: 600; }
 .plc-day .d span { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
 .plc-day.done .d b { color: var(--tertiary); text-decoration: line-through; }
+
+/* ===== 入门：术语卡 / 入门课 / 背诵 ===== */
+.plc-basics-progress {
+  background: var(--blue-50); color: var(--blue-700); border-radius: var(--r-sm);
+  font-size: 12.5px; padding: 8px 12px; margin-bottom: 12px;
+}
+.plc-sec-title { font-size: 15px; color: var(--ink); margin: 16px 0 8px; }
+.plc-sec-title span { font-size: 12px; color: var(--muted); font-weight: 400; }
+.plc-chap-list { margin-bottom: 4px; }
+.plc-chap {
+  display: flex; align-items: center; gap: 10px; width: 100%; text-align: left;
+  background: #fff; border: 1px solid var(--rule); border-radius: var(--r-md);
+  padding: 11px 12px; margin-bottom: 8px; box-shadow: var(--shadow-card);
+}
+.plc-chap-num {
+  flex: none; width: 26px; height: 26px; border-radius: 50%;
+  background: var(--grad-active); color: var(--blue-700); font-size: 13px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.plc-chap-main { flex: 1; min-width: 0; }
+.plc-chap-main b { display: block; font-size: 13.5px; color: var(--ink); line-height: 1.4; }
+.plc-chap-main span { display: block; font-size: 11.5px; color: var(--muted); margin-top: 2px; line-height: 1.4; }
+.plc-chap-meta { flex: none; font-size: 11px; color: var(--muted); white-space: nowrap; }
+.plc-chap.done { border-color: var(--blue-300); background: var(--blue-50); }
+.plc-chap.done .plc-chap-meta { color: var(--blue-700); }
+
+.plc-basics-tools { display: flex; gap: 8px; margin-bottom: 10px; }
+.plc-basics-tools .btn { flex: 1; }
+.plc-search {
+  width: 100%; border: 1px solid var(--rule); border-radius: 999px;
+  background: #fff; padding: 10px 14px; font-size: 14px; color: var(--ink);
+  margin-bottom: 10px; outline: none; font-family: inherit;
+}
+.plc-search:focus { border-color: var(--blue-500); box-shadow: 0 0 0 3px var(--blue-100); }
+
+.plc-term {
+  background: #fff; border: 1px solid var(--rule); border-radius: var(--r-md);
+  padding: 12px 13px; margin-bottom: 9px; box-shadow: var(--shadow-card);
+  cursor: pointer;
+}
+.plc-term.done { border-color: var(--blue-300); }
+.plc-term-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.plc-term-name b { font-size: 14.5px; color: var(--ink); }
+.plc-term-en { display: block; font-size: 11px; color: var(--muted); margin-top: 2px; }
+.plc-term-cat {
+  flex: none; font-size: 10.5px; color: var(--blue-700); background: var(--blue-100);
+  border-radius: 6px; padding: 2px 7px; white-space: nowrap;
+}
+.plc-term-brief { font-size: 13px; color: #374151; line-height: 1.65; margin-top: 6px; }
+.plc-term-body { border-top: 1px dashed var(--rule); margin-top: 10px; padding-top: 10px; }
+.plc-term-detail { font-size: 13.5px; color: #374151; line-height: 1.8; }
+.plc-term-item { margin-top: 8px; font-size: 13px; line-height: 1.7; color: #374151; }
+.plc-term-item b { display: block; font-size: 12px; color: var(--blue-700); margin-bottom: 2px; }
+.plc-term-item.mem { background: var(--yellow-50); border-radius: var(--r-sm); padding: 8px 10px; color: #5A4A22; }
+.plc-term-body .plc-mini { margin-top: 10px; }
+
+.plc-flash-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.plc-flash-prog { font-size: 12px; color: var(--muted); }
+.plc-flash-card { min-height: 240px; text-align: center; padding: 22px 16px; }
+.plc-flash-name { font-size: 26px; font-weight: 700; color: var(--ink); margin: 14px 0 4px; line-height: 1.3; }
+.plc-flash-en { font-size: 12px; color: var(--muted); margin-bottom: 16px; }
+.plc-flash-reveal { width: 100%; }
+.plc-flash-ans { text-align: left; }
+.plc-flash-ans .plc-term-brief { font-size: 14px; margin: 0 0 8px; }
+.plc-flash-ans .plc-term-detail { font-size: 13.5px; }
+
+.plc-chapter-terms { margin-top: 18px; border-top: 1px solid var(--rule); padding-top: 12px; }
+.plc-chapter-terms b { display: block; font-size: 12px; color: var(--blue-700); margin-bottom: 8px; }
+.plc-term-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.plc-term-chip {
+  border: 1px solid var(--blue-300); background: var(--blue-50); color: var(--blue-700);
+  border-radius: 999px; padding: 5px 10px; font-size: 12px;
+}
+.plc-takeaway {
+  background: var(--blue-50); color: var(--blue-700); border-radius: var(--r-sm);
+  padding: 9px 12px; font-size: 13px; line-height: 1.6; margin: 14px 0;
+}
+.plc-chapter-done { width: 100%; margin-top: 4px; }
+.plc-chapter-done:disabled { opacity: .65; }

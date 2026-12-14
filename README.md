@@ -16,7 +16,7 @@
 - 📒 **生词本**：查过的单词自动收藏（含出处），首页单词卡自动循环复习，复习少的优先出现
 - 🔤 **雅思核心 4000 词**：按词频排序，可搜索浏览、一键加入生词本；首页单词卡每天自动换一批 20 个新词
 - 📇 **每日单词卡**：点击翻面查看释义和例句
-- ⚙️ **雷赛 PLC 初级备考**：130 道题库（单选 / 多选 / 完形填空）+ 考点清单 + 字面陷阱与易混对照 + 21 天计划打卡 + 两道编程题参考代码；做错的题自动进错题本，答对自动移出
+- ⚙️ **雷赛 PLC 初级备考**：130 道题库（单选 / 多选 / 完形填空）+ 零基础入门课（6 节）+ 62 个术语卡（详解 / 例子 / 考点 / 记忆口诀）+ 背诵模式 + 考点清单 + 字面陷阱与易混对照 + 21 天计划打卡 + 两道编程题参考代码；做错的题自动进错题本，答对自动移出
 - 🎯 **今日目标**：进度条追踪，数据按天自动保存
 - ✅ **每日打卡**：连续学习天数统计（断签自动重计）
 - 📴 **离线可用**：Service Worker 缓存，没网也能打开
@@ -38,7 +38,7 @@ index.html              页面结构
 styles.css              样式
 app.js                  主页 / 打卡 / 导航逻辑
 reading.js              经济学人阅读 + 点词翻译
-plc.js / plc.css        PLC 初级备考模块（刷题 / 错题本 / 考点 / 计划）
+plc.js / plc.css        PLC 初级备考模块（入门 / 刷题 / 错题本 / 考点 / 计划）
 sw.js                   Service Worker（离线缓存 + 静默更新）
 manifest.webmanifest    PWA 配置
 icons/                  App 图标
@@ -47,6 +47,7 @@ data/dict.json          内置英汉词典
 data/plc-quiz.json      PLC 130 题题库
 data/plc-notes.json     PLC 考点清单（Markdown）
 data/plc-plan.json      PLC 21 天学习计划
+data/plc-basics.json    PLC 入门课 + 62 个术语卡（详解）
 scripts/fetch_articles.py   每日抓稿脚本
 scripts/build_dict.py       词典构建脚本
 .github/workflows/deploy.yml          推送自动部署

@@ -23,6 +23,7 @@ const ASSETS = [
   './data/plc-quiz.json',
   './data/plc-notes.json',
   './data/plc-plan.json',
+  './data/plc-basics.json',
 ];
 
 self.addEventListener('install', (e) => {
