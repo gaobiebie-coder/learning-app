@@ -11,6 +11,7 @@
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="plc.css">
 </head>
 <body>
   <!-- 首页 -->
@@ -133,6 +134,35 @@
     <div class="card list-item" id="vocab-card"><span class="icon">📒</span><div><b>生词本</b><p id="vocab-count">阅读查词自动收藏</p></div><span class="chev">›</span></div>
     <div class="card list-item" id="ielts-card"><span class="icon">🔤</span><div><b>雅思核心词</b><p>4000 词 · 按词频排序</p></div><span class="chev">›</span></div>
     <div class="card list-item" id="econ-card"><span class="icon">📰</span><div><b>经济学人</b><p>每日精读一篇</p></div><span class="chev">›</span></div>
+    <div class="card list-item" id="plc-card"><span class="icon">⚙️</span><div><b>雷赛 PLC 初级</b><p id="plc-card-sub">130 题 · 考点清单 · 21 天计划</p></div><span class="chev">›</span></div>
+
+    <!-- PLC 初级备考浮层 -->
+    <div class="plc-overlay hidden" id="plc-overlay">
+      <div class="plc-topbar">
+        <button class="plc-back" id="plc-back" aria-label="返回">‹</button>
+        <div class="plc-title"><b>雷赛 PLC 初级 · 备考</b><span id="plc-sub">加载中…</span></div>
+      </div>
+      <div class="plc-subtabs">
+        <button class="plc-subtab active" data-plc-tab="quiz">刷题</button>
+        <button class="plc-subtab" data-plc-tab="wrong">错题本</button>
+        <button class="plc-subtab" data-plc-tab="notes">考点</button>
+        <button class="plc-subtab" data-plc-tab="plan">计划</button>
+      </div>
+      <div class="plc-body">
+        <div class="plc-view active" id="plc-view-quiz"></div>
+        <div class="plc-view" id="plc-view-wrong"></div>
+        <div class="plc-view" id="plc-view-notes"></div>
+        <div class="plc-view" id="plc-view-plan"></div>
+      </div>
+      <!-- 考点阅读层 -->
+      <div class="plc-note-overlay hidden" id="plc-note-overlay">
+        <div class="plc-topbar">
+          <button class="plc-back" id="plc-note-back" aria-label="返回">‹</button>
+          <div class="plc-title"><b id="plc-note-title"></b></div>
+        </div>
+        <div class="plc-body"><div class="plc-md" id="plc-note-body"></div></div>
+      </div>
+    </div>
 
     <!-- 生词本浮层 -->
     <div class="overlay hidden" id="vocab-overlay">
@@ -188,5 +218,6 @@
   <script src="vocab.js"></script>
   <script src="ielts.js"></script>
   <script src="library.js"></script>
+  <script src="plc.js"></script>
 </body>
 </html>

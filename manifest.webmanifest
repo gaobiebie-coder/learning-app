@@ -1,7 +1,7 @@
 {
   "name": "每日学习",
   "short_name": "每日学习",
-  "description": "每日单词、外刊阅读、原著精读的手机学习软件",
+  "description": "每日单词、外刊阅读、原著精读、雷赛 PLC 备考的手机学习软件",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

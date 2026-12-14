@@ -11,6 +11,8 @@ const ASSETS = [
   './vocab.js',
   './ielts.js',
   './library.js',
+  './plc.js',
+  './plc.css',
   './vendor/jszip.min.js',
   './manifest.webmanifest',
   './icons/icon-192.png',
@@ -18,6 +20,9 @@ const ASSETS = [
   './data/articles.json',
   './data/dict.json',
   './data/ielts.json',
+  './data/plc-quiz.json',
+  './data/plc-notes.json',
+  './data/plc-plan.json',
 ];
 
 self.addEventListener('install', (e) => {
