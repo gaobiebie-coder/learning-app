@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-13 09:39 UTC",
+ "updated": "2026-12-14 09:58 UTC",
  "articles": [
+  {
+   "title": "When will AI start improving itself recursively?",
+   "summary": "Researchers at the field’s biggest conference are divided",
+   "link": "https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively",
+   "section": "科技",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "David Lisnard’s surge is upending France’s presidential race",
+   "summary": "Lisnardmania is energising the centre of French politics, at last",
+   "link": "https://www.economist.com/europe/2026/12/13/david-lisnards-surge-is-upending-frances-presidential-race",
+   "section": "欧洲",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "India is embarrassing itself with its approach to Pakistan",
+   "summary": "The bigger, more powerful country comes off as small-minded",
+   "link": "https://www.economist.com/asia/2026/12/13/india-is-embarrassing-itself-with-its-approach-to-pakistan",
+   "section": "亚洲",
+   "date": "2026-12-13"
+  },
   {
    "title": "A series of sordid scandals discredits American sports betting",
    "summary": "They are making clear the social cost of increased gambling",
@@ -399,27 +420,6 @@
    "link": "https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots",
    "section": "国际",
    "date": "2026-12-08"
-  },
-  {
-   "title": "The price of Princess Diana’s revenge",
-   "summary": "One of the most famous dresses in history has broken an auction record",
-   "link": "https://www.economist.com/culture/2026/12/08/the-price-of-princess-dianas-revenge",
-   "section": "文化",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Bartleby newsletter: Agents are even more irritating than people",
-   "summary": "Andrew Palmer, our Bartleby columnist, on the role of AI in justice and management",
-   "link": "https://www.economist.com/business/2026/12/07/bartleby-newsletter-agents-are-even-more-irritating-than-people",
-   "section": "商业",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "The Climate Issue newsletter: The greatest geoscientific show on Earth",
-   "summary": "Oliver Morton, our planetary-affairs editor, at the annual gathering of the American Geophysical Union",
-   "link": "https://www.economist.com/science-and-technology/2026/12/07/the-climate-issue-newsletter-the-greatest-geoscientific-show-on-earth",
-   "section": "科技",
-   "date": "2026-12-07"
   }
  ]
 }
