@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-14 09:58 UTC",
+ "updated": "2026-12-15 16:01 UTC",
  "articles": [
+  {
+   "title": "Is Oracle betting the house on OpenAI?",
+   "summary": "Investors worry about Larry Ellison’s expensive push into cloud computing",
+   "link": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
+   "section": "商业",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "The era of internet anonymity is over",
+   "summary": "Online unmasking will change how people surf—and how companies track them",
+   "link": "https://www.economist.com/business/2026/12/14/the-era-of-internet-anonymity-is-over",
+   "section": "商业",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Bartleby newsletter: Codename Amnesia",
+   "summary": "Andrew Palmer, our Bartleby columnist, on the naming of projects",
+   "link": "https://www.economist.com/business/2026/12/14/bartleby-newsletter-codename-amnesia",
+   "section": "商业",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Sabotage or no, the explosion in Serbia is all about Russia",
+   "summary": "It is a disaster for the new democratic government, and for NATO",
+   "link": "https://www.economist.com/europe/2026/12/14/sabotage-or-no-the-explosion-in-serbia-is-all-about-russia",
+   "section": "欧洲",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Café Europa newsletter: A bomb outside my window",
+   "summary": "Ollie Carroll, our Kyiv correspondent, reports from the new front-line city",
+   "link": "https://www.economist.com/europe/2026/12/14/cafe-europa-newsletter-a-bomb-outside-my-window",
+   "section": "欧洲",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "How Taiwan built a submarine from scratch",
+   "summary": "With plenty of foreign help, despite Chinese threats",
+   "link": "https://www.economist.com/asia/2026/12/14/how-taiwan-built-a-submarine-from-scratch",
+   "section": "亚洲",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Why Muhammad Bin Salman is nowhere to be seen",
+   "summary": "Saudi Arabia is threatened by the Houthis—and lacks a plan to beat them",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/14/why-muhammad-bin-salman-is-nowhere-to-be-seen",
+   "section": "中东与非洲",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "The War Room newsletter: Songs of war",
+   "summary": "For those who have not experienced war, songs are a superb way to gain a sense of it, writes Alex Turner, our defence editor, who ranks our readers’ favourite wartime tracks",
+   "link": "https://www.economist.com/international/2026/12/14/the-war-room-newsletter-songs-of-war",
+   "section": "国际",
+   "date": "2026-12-14"
+  },
   {
    "title": "When will AI start improving itself recursively?",
    "summary": "Researchers at the field’s biggest conference are divided",
@@ -364,62 +420,6 @@
    "link": "https://www.economist.com/asia/2026/12/09/why-karachi-one-of-the-worlds-least-liveable-cities-keeps-growing",
    "section": "亚洲",
    "date": "2026-12-09"
-  },
-  {
-   "title": "Middle East Dispatch newsletter: The quandary facing Gulf leaders",
-   "summary": "Gregg Carlstrom, our Middle East correspondent, looks at the gap between public rhetoric and private sentiment in the region",
-   "link": "https://www.economist.com/middle-east-and-africa/2026/12/09/middle-east-dispatch-newsletter-the-quandary-facing-gulf-leaders",
-   "section": "中东与非洲",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "A modest proposal for an immodest president",
-   "summary": "How to raise loads of money to beautify America",
-   "link": "https://www.economist.com/leaders/2026/12/08/a-modest-proposal-for-an-immodest-president",
-   "section": "社论",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Can a rudderless Substack thrive in the AI era?",
-   "summary": "New creators are struggling to break through",
-   "link": "https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era",
-   "section": "商业",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Reforms are making China’s courts more just. AI is helping, too",
-   "summary": "But the legal system offers little protection to those who cross the Communist Party",
-   "link": "https://www.economist.com/china/2026/12/08/reforms-are-making-chinas-courts-more-just-ai-is-helping-too",
-   "section": "中国",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "The AfD is turning German politics upside-down",
-   "summary": "Its capture of power in Saxony-Anhalt marks a turning point in the country’s history",
-   "link": "https://www.economist.com/europe/2026/12/08/the-afd-is-turning-german-politics-upside-down",
-   "section": "欧洲",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Analysing Africa newsletter: Has Abiy Ahmed staged a constitutional power-grab?",
-   "summary": "Tom Gardner, our Africa correspondent, on the prime minister’s sweeping reforms",
-   "link": "https://www.economist.com/middle-east-and-africa/2026/12/08/analysing-africa-newsletter-has-abiy-ahmed-staged-a-constitutional-power-grab",
-   "section": "中东与非洲",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Gulf allies are angry with Donald Trump and Democrats alike",
-   "summary": "They are furious with America, but also fear abandonment",
-   "link": "https://www.economist.com/international/2026/12/08/gulf-allies-are-angry-with-donald-trump-and-democrats-alike",
-   "section": "国际",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "The War Room newsletter: Encode the laws of war into killer robots",
-   "summary": "Kenneth Cukier, our deputy executive editor, makes the case for humane autonomous weapons",
-   "link": "https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots",
-   "section": "国际",
-   "date": "2026-12-08"
   }
  ]
 }
