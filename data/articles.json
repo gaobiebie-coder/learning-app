@@ -1,11 +1,60 @@
 {
- "updated": "2026-12-15 16:01 UTC",
+ "updated": "2026-12-16 09:50 UTC",
  "articles": [
+  {
+   "title": "Disney World and the paradox at the heart of America’s economy",
+   "summary": "The park also offers a lesson in price discrimination (and a lot of fun)",
+   "link": "https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy",
+   "section": "商业",
+   "date": "2026-12-15"
+  },
   {
    "title": "Is Oracle betting the house on OpenAI?",
    "summary": "Investors worry about Larry Ellison’s expensive push into cloud computing",
    "link": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
    "section": "商业",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Despite high-tech successes, China’s economy will struggle in 2027",
+   "summary": "Trade wars and weak employment are compounding gloom",
+   "link": "https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027",
+   "section": "中国",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Donald Trump’s seized tankers are absurdly costly",
+   "summary": "Grabbing them turns out to be the easy part",
+   "link": "https://www.economist.com/united-states/2026/12/15/donald-trumps-seized-tankers-are-absurdly-costly",
+   "section": "美国",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Asia Bulletin: Takaichi Sanae’s costly gamble",
+   "summary": "Aaron Connelly, Asia diplomatic editor, asks whether Japan’s prime minister is squandering her popularity",
+   "link": "https://www.economist.com/asia/2026/12/15/asia-bulletin-takaichi-sanaes-costly-gamble",
+   "section": "亚洲",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Analysing Africa newsletter: Is there an African country of the year?",
+   "summary": "John McDermott, our chief Africa correspondent, considers the continent’s candidates",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/15/analysing-africa-newsletter-is-there-an-african-country-of-the-year",
+   "section": "中东与非洲",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "The big mouths of Donald Trump and Vladimir Putin",
+   "summary": "From world leaders to weekly columnists, everyone does better with a word limit",
+   "link": "https://www.economist.com/international/2026/12/15/the-big-mouths-of-donald-trump-and-vladimir-putin",
+   "section": "国际",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Before we reveal our country of the year, we assess past winners",
+   "summary": "We sometimes hope a bit too much",
+   "link": "https://www.economist.com/international/2026/12/15/before-we-reveal-our-country-of-the-year-we-assess-past-winners",
+   "section": "国际",
    "date": "2026-12-15"
   },
   {
@@ -44,7 +93,7 @@
    "date": "2026-12-14"
   },
   {
-   "title": "Why Muhammad Bin Salman is nowhere to be seen",
+   "title": "Why Muhammad bin Salman is nowhere to be seen",
    "summary": "Saudi Arabia is threatened by the Houthis—and lacks a plan to beat them",
    "link": "https://www.economist.com/middle-east-and-africa/2026/12/14/why-muhammad-bin-salman-is-nowhere-to-be-seen",
    "section": "中东与非洲",
@@ -371,55 +420,6 @@
    "link": "https://www.economist.com/culture/2026/12/10/where-can-you-find-the-worlds-most-underrated-museum",
    "section": "文化",
    "date": "2026-12-10"
-  },
-  {
-   "title": "America needs more Buffett, less bitcoin",
-   "summary": "The case for financial paternalism",
-   "link": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
-   "section": "商业",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Should America steal technology from foreign firms?",
-   "summary": "Its spooks are gathering intelligence to help its businesses compete with China",
-   "link": "https://www.economist.com/business/2026/12/09/should-america-steal-technology-from-foreign-firms",
-   "section": "商业",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "America’s packaging giant is back in its box",
-   "summary": "International Paper’s decision to focus on its home market is a sensible one",
-   "link": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
-   "section": "商业",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "The Economist Pro newsletter: Will China take all manufacturing?",
-   "summary": "“A transformation has occurred in the past 15 years and there is little sign of it stopping,” writes Kenneth Cukier, our deputy executive editor",
-   "link": "https://www.economist.com/business/2026/12/09/the-economist-pro-newsletter-will-china-take-all-manufacturing",
-   "section": "商业",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "People prefer films that mirror their personalities",
-   "summary": "Romcom fans come out well",
-   "link": "https://www.economist.com/science-and-technology/2026/12/09/people-prefer-films-that-mirror-their-personalities",
-   "section": "科技",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "NASA’s new pictures are as important as they are beautiful",
-   "summary": "Data from a new telescope will be one of the great astronomical resources",
-   "link": "https://www.economist.com/science-and-technology/2026/12/09/nasas-new-pictures-are-as-important-as-they-are-beautiful",
-   "section": "科技",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Why Karachi, one of the world’s least liveable cities, keeps growing",
-   "summary": "Despite abysmal governance, Pakistan’s teeming megacity absorbs young masses",
-   "link": "https://www.economist.com/asia/2026/12/09/why-karachi-one-of-the-worlds-least-liveable-cities-keeps-growing",
-   "section": "亚洲",
-   "date": "2026-12-09"
   }
  ]
 }
