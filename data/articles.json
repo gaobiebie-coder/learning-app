@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-16 09:50 UTC",
+ "updated": "2026-12-17 02:23 UTC",
  "articles": [
+  {
+   "title": "Why nobody wants luxury stocks this Christmas",
+   "summary": "A Madison Avenue safari",
+   "link": "https://www.economist.com/business/2026/12/16/why-nobody-wants-luxury-stocks-this-christmas",
+   "section": "商业",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "The Economist Pro newsletter: A world of suffering from continually updated encryption",
+   "summary": "Kenn Cukier, our deputy executive editor, on the race between cryptographers and hackers",
+   "link": "https://www.economist.com/business/2026/12/16/the-economist-pro-newsletter-a-world-of-suffering-from-continually-updated-encryption",
+   "section": "商业",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "A newly discovered material superconducts at a record-breaking 0°C",
+   "summary": "But only under colossal amounts of pressure",
+   "link": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+   "section": "科技",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "BepiColombo will uncover the mysteries of Mercury",
+   "summary": "There is more to the solar system’s smallest planet than meets the eye",
+   "link": "https://www.economist.com/science-and-technology/2026/12/16/bepicolombo-will-uncover-the-mysteries-of-mercury",
+   "section": "科技",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "How the Big Apple came to loathe Big Tech",
+   "summary": "New rules aimed at Amazon’s delivery system are only the latest scuffle",
+   "link": "https://www.economist.com/united-states/2026/12/16/how-the-big-apple-came-to-loathe-big-tech",
+   "section": "美国",
+   "date": "2026-12-16"
+  },
   {
    "title": "Disney World and the paradox at the heart of America’s economy",
    "summary": "The park also offers a lesson in price discrimination (and a lot of fun)",
@@ -93,9 +128,9 @@
    "date": "2026-12-14"
   },
   {
-   "title": "Why Muhammad bin Salman is nowhere to be seen",
+   "title": "Why Muhammad bin Salman is keeping his head down",
    "summary": "Saudi Arabia is threatened by the Houthis—and lacks a plan to beat them",
-   "link": "https://www.economist.com/middle-east-and-africa/2026/12/14/why-muhammad-bin-salman-is-nowhere-to-be-seen",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/14/why-muhammad-bin-salman-is-keeping-his-head-down",
    "section": "中东与非洲",
    "date": "2026-12-14"
   },
@@ -384,41 +419,6 @@
    "summary": "The incoming prime minister has a different tone. How will he govern?",
    "link": "https://www.economist.com/middle-east-and-africa/2026/12/10/gadi-eisenkot-has-a-bulging-intray",
    "section": "中东与非洲",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Space: the final frontier of war",
-   "summary": "Countries are taking up arms in the cosmos",
-   "link": "https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war",
-   "section": "国际",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "What the biggest and newest Guggenheim reveals",
-   "summary": "Art museums are brands as well as buildings",
-   "link": "https://www.economist.com/culture/2026/12/10/what-the-biggest-and-newest-guggenheim-reveals",
-   "section": "文化",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "The best films of 2026, as picked by The Economist",
-   "summary": "Sheep and soldiers, chefs and CIA agents starred in the best movies of the year",
-   "link": "https://www.economist.com/culture/2026/12/10/the-best-films-of-2026-as-picked-by-the-economist",
-   "section": "文化",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Why J.R.R. Tolkien never goes out of date",
-   "summary": "So long as power corrupts, evil rings will seem relevant",
-   "link": "https://www.economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
-   "section": "文化",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Where can you find the world’s most underrated museum?",
-   "summary": "One of the largest collections of Van Goghs is tucked in a forest. It’s worth the trek",
-   "link": "https://www.economist.com/culture/2026/12/10/where-can-you-find-the-worlds-most-underrated-museum",
-   "section": "文化",
    "date": "2026-12-10"
   }
  ]
