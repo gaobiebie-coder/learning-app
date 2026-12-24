@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-23 02:18 UTC",
+ "updated": "2026-12-24 02:37 UTC",
  "articles": [
+  {
+   "title": "Who was the best CEO of 2026?",
+   "summary": "We assess the world’s top-performing chief executives",
+   "link": "https://www.economist.com/business/2026/12/23/who-was-the-best-ceo-of-2026",
+   "section": "商业",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "How Iraq’s new strongman is gaining from America’s war with Iran",
+   "summary": "Donald Trump is puffing up the prime minister. Iran wants to puncture his clout",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/23/how-iraqs-new-strongman-is-gaining-from-americas-war-with-iran",
+   "section": "中东与非洲",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "The six best Clint Eastwood films",
+   "summary": "Appreciating the career of a Western icon",
+   "link": "https://www.economist.com/culture/2026/12/23/the-six-best-clint-eastwood-films",
+   "section": "文化",
+   "date": "2026-12-23"
+  },
   {
    "title": "The quirky streamers growing twice as fast as Netflix and co",
    "summary": "From drag queens to dressage, niche content is thriving",
@@ -398,27 +419,6 @@
    "summary": "They are making clear the social cost of increased gambling",
    "link": "https://www.economist.com/united-states/2026/12/12/a-series-of-sordid-scandals-discredits-american-sports-betting",
    "section": "美国",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "A budget brawl exposed deep divides among Republicans",
-   "summary": "Congress avoided a government shutdown. But a bigger fight is looming, and Democrats will have the upper hand",
-   "link": "https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans",
-   "section": "美国",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Checks and Balance newsletter: Medicare for Some",
-   "summary": "John Prideaux, our executive editor, on what it would take to give all Americans health care",
-   "link": "https://www.economist.com/united-states/2026/12/12/checks-and-balance-newsletter-medicare-for-some",
-   "section": "美国",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Binyamin Netanyahu divided and diminished his country",
-   "summary": "Even out of office he will continue to split Israelis",
-   "link": "https://www.economist.com/middle-east-and-africa/2026/12/12/binyamin-netanyahu-divided-and-diminished-his-country",
-   "section": "中东与非洲",
    "date": "2026-12-12"
   }
  ]
