@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-25 02:34 UTC",
+ "updated": "2026-12-26 02:19 UTC",
  "articles": [
+  {
+   "title": "How fast do you lose fitness?",
+   "summary": "Gym rats seem to have it better than cardio nuts",
+   "link": "https://www.economist.com/science-and-technology/2026/12/25/how-fast-do-you-lose-fitness",
+   "section": "科技",
+   "date": "2026-12-25"
+  },
   {
    "title": "China has an anaconda strategy for unifying with Taiwan",
    "summary": "It is sending its coastguard around the island to tighten the squeeze",
@@ -412,13 +419,6 @@
    "summary": "Researchers at the field’s biggest conference are divided",
    "link": "https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively",
    "section": "科技",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "David Lisnard’s surge is upending France’s presidential race",
-   "summary": "Lisnardmania is shaking up the broad centre of French politics, at last",
-   "link": "https://www.economist.com/europe/2026/12/13/david-lisnards-surge-is-upending-frances-presidential-race",
-   "section": "欧洲",
    "date": "2026-12-13"
   }
  ]
