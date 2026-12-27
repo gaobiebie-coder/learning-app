@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-26 02:19 UTC",
+ "updated": "2026-12-27 01:29 UTC",
  "articles": [
+  {
+   "title": "Donald Trump thinks Greenland is American now",
+   "summary": "A year on, the episode has damaged America’s credibility",
+   "link": "https://www.economist.com/europe/2026/12/26/donald-trump-thinks-greenland-is-american-now",
+   "section": "欧洲",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Kenya joins a burgeoning club of African oil producers",
+   "summary": "The move could help its economy in the long term",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/26/kenya-joins-a-burgeoning-club-of-african-oil-producers",
+   "section": "中东与非洲",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Can you ruin the wonder of “Harry Potter”?",
+   "summary": "The TV version has bursts of magic, but feels flat",
+   "link": "https://www.economist.com/culture/2026/12/26/can-you-ruin-the-wonder-of-harry-potter",
+   "section": "文化",
+   "date": "2026-12-26"
+  },
   {
    "title": "How fast do you lose fitness?",
    "summary": "Gym rats seem to have it better than cardio nuts",
@@ -399,27 +420,6 @@
    "link": "https://www.economist.com/asia/2026/12/14/how-taiwan-built-a-submarine-from-scratch",
    "section": "亚洲",
    "date": "2026-12-14"
-  },
-  {
-   "title": "Why Muhammad bin Salman is keeping his head down",
-   "summary": "Saudi Arabia is threatened by the Houthis—and lacks a plan to beat them",
-   "link": "https://www.economist.com/middle-east-and-africa/2026/12/14/why-muhammad-bin-salman-is-keeping-his-head-down",
-   "section": "中东与非洲",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "The War Room newsletter: Songs of war",
-   "summary": "For those who have not experienced war, songs are a superb way to gain a sense of it, writes Alex Turner, our defence editor, who ranks our readers’ favourite wartime tracks",
-   "link": "https://www.economist.com/international/2026/12/14/the-war-room-newsletter-songs-of-war",
-   "section": "国际",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "When will AI start improving itself recursively?",
-   "summary": "Researchers at the field’s biggest conference are divided",
-   "link": "https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively",
-   "section": "科技",
-   "date": "2026-12-13"
   }
  ]
 }
