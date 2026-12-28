@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-27 01:29 UTC",
+ "updated": "2026-12-28 02:08 UTC",
  "articles": [
+  {
+   "title": "Cruise holidays are bigger than ever",
+   "summary": "Supersize vessels are luring ever more passengers",
+   "link": "https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever",
+   "section": "商业",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Can America beat China in open AI models?",
+   "summary": "Amazon, Nvidia and others are taking up the fight",
+   "link": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+   "section": "商业",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Deaths from car crashes are rising in American cities",
+   "summary": "Bigger cars are only part of the problem",
+   "link": "https://www.economist.com/united-states/2026/12/27/deaths-from-car-crashes-are-rising-in-american-cities",
+   "section": "美国",
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Delhi is at last getting serious about cleaning up its air",
+   "summary": "India’s capital has taken the first step in a very long journey",
+   "link": "https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air",
+   "section": "亚洲",
+   "date": "2026-12-27"
+  },
   {
    "title": "Donald Trump thinks Greenland is American now",
    "summary": "A year on, the episode has damaged America’s credibility",
@@ -391,34 +419,6 @@
    "summary": "Online unmasking will change how people surf—and how companies track them",
    "link": "https://www.economist.com/business/2026/12/14/the-era-of-internet-anonymity-is-over",
    "section": "商业",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Bartleby newsletter: Codename Amnesia",
-   "summary": "Andrew Palmer, our Bartleby columnist, on the naming of projects",
-   "link": "https://www.economist.com/business/2026/12/14/bartleby-newsletter-codename-amnesia",
-   "section": "商业",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Sabotage or no, the explosion in Serbia is all about Russia",
-   "summary": "It is a disaster for the new democratic government, and for NATO",
-   "link": "https://www.economist.com/europe/2026/12/14/sabotage-or-no-the-explosion-in-serbia-is-all-about-russia",
-   "section": "欧洲",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Café Europa newsletter: A bomb outside my window",
-   "summary": "Ollie Carroll, our Kyiv correspondent, reports from the new front-line city",
-   "link": "https://www.economist.com/europe/2026/12/14/cafe-europa-newsletter-a-bomb-outside-my-window",
-   "section": "欧洲",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "How Taiwan built a submarine from scratch",
-   "summary": "With plenty of foreign help, despite Chinese threats",
-   "link": "https://www.economist.com/asia/2026/12/14/how-taiwan-built-a-submarine-from-scratch",
-   "section": "亚洲",
    "date": "2026-12-14"
   }
  ]
