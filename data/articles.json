@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-29 04:12 UTC",
+ "updated": "2026-12-30 02:41 UTC",
  "articles": [
+  {
+   "title": "Surging electricity investment is transforming life in the global south",
+   "summary": "Its power systems are developing very differently to those of the rich world",
+   "link": "https://www.economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+   "section": "商业",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "The chip war has entered a dangerous new phase",
+   "summary": "America’s latest round of export controls is the toughest yet",
+   "link": "https://www.economist.com/business/2026/12/29/the-chip-war-has-entered-a-dangerous-new-phase",
+   "section": "商业",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "The thorny politics of America’s strike on Cuba",
+   "summary": "Donald Trump’s military power and political strength are diverging",
+   "link": "https://www.economist.com/united-states/2026/12/29/the-thorny-politics-of-americas-strike-on-cuba",
+   "section": "美国",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "South Sudan’s leaders have run the country into the ground",
+   "summary": "Outsiders who helped forge the state have let them do it",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/29/south-sudans-leaders-have-run-the-country-into-the-ground",
+   "section": "中东与非洲",
+   "date": "2026-12-29"
+  },
   {
    "title": "China scoffs at America’s new chip controls",
    "summary": "But its threats of retaliation betray its worries",
@@ -391,34 +419,6 @@
    "summary": "Investors worry about Larry Ellison’s expensive push into cloud computing",
    "link": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
    "section": "商业",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Despite high-tech successes, China’s economy will struggle in 2027",
-   "summary": "Trade wars and weak employment are compounding gloom",
-   "link": "https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027",
-   "section": "中国",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Donald Trump’s seized tankers are absurdly costly",
-   "summary": "Grabbing them turns out to be the easy part",
-   "link": "https://www.economist.com/united-states/2026/12/15/donald-trumps-seized-tankers-are-absurdly-costly",
-   "section": "美国",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Asia Bulletin: Takaichi Sanae’s costly gamble",
-   "summary": "Aaron Connelly, Asia diplomatic editor, asks whether Japan’s prime minister is squandering her popularity",
-   "link": "https://www.economist.com/asia/2026/12/15/asia-bulletin-takaichi-sanaes-costly-gamble",
-   "section": "亚洲",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Analysing Africa newsletter: Is there an African country of the year?",
-   "summary": "John McDermott, our chief Africa correspondent, considers the continent’s candidates",
-   "link": "https://www.economist.com/middle-east-and-africa/2026/12/15/analysing-africa-newsletter-is-there-an-african-country-of-the-year",
-   "section": "中东与非洲",
    "date": "2026-12-15"
   }
  ]
