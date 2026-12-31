@@ -1,9 +1,226 @@
 {
- "updated": "2026-12-30 02:41 UTC",
+ "updated": "2026-12-31 02:41 UTC",
  "articles": [
   {
+   "title": "Poor countries are no longer starved of energy",
+   "summary": "Thank cheap renewables and free enterprise",
+   "link": "https://www.economist.com/leaders/2026/12/30/poor-countries-are-no-longer-starved-of-energy",
+   "section": "社论",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Why France’s choice matters for all of Europe",
+   "summary": "The crowded political middle needs to pick a single candidate, or all will fail",
+   "link": "https://www.economist.com/leaders/2026/12/30/why-frances-choice-matters-for-all-of-europe",
+   "section": "社论",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Taxing is hard. Even in China",
+   "summary": "The government fears autonomy and accountability",
+   "link": "https://www.economist.com/leaders/2026/12/30/taxing-is-hard-even-in-china",
+   "section": "社论",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "An “AI Chernobyl” looks horrifyingly plausible",
+   "summary": "Governments are dangerously unprepared",
+   "link": "https://www.economist.com/leaders/2026/12/30/an-ai-chernobyl-looks-horrifyingly-plausible",
+   "section": "社论",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Change in Cuba requires patience. Donald Trump has none",
+   "summary": "His bombing raid sends a worrying signal about the next two years",
+   "link": "https://www.economist.com/leaders/2026/12/30/change-in-cuba-requires-patience-donald-trump-has-none",
+   "section": "社论",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "How bad a disaster will it take to slow down AI development?",
+   "summary": "Three alarming scenarios are now within the realm of the possible",
+   "link": "https://www.economist.com/briefing/2026/12/30/how-bad-a-disaster-will-it-take-to-slow-down-ai-development",
+   "section": "深度报道",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "A New Year message from the CEO",
+   "summary": "Stew Pidd reflects on the future of AI",
+   "link": "https://www.economist.com/business/2026/12/30/a-new-year-message-from-the-ceo",
+   "section": "商业",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "More companies are inventing characters to boost their brand",
+   "summary": "Some can even boost sales too",
+   "link": "https://www.economist.com/business/2026/12/30/more-companies-are-inventing-characters-to-boost-their-brand",
+   "section": "商业",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Big tobacco’s last big deal",
+   "summary": "Japan Tobacco and Altria bid for Imperial Brands",
+   "link": "https://www.economist.com/business/2026/12/30/big-tobaccos-last-big-deal",
+   "section": "商业",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "The appendix is a surprisingly useful organ",
+   "summary": "Data suggest it should be removed less often",
+   "link": "https://www.economist.com/science-and-technology/2026/12/30/the-appendix-is-a-surprisingly-useful-organ",
+   "section": "科技",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Testing the next generation of space tech while plummeting towards Earth",
+   "summary": "Science aboard the vomit comet",
+   "link": "https://www.economist.com/science-and-technology/2026/12/30/testing-the-next-generation-of-space-tech-while-plummeting-towards-earth",
+   "section": "科技",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "China has a snitch problem",
+   "summary": "The government wants informers, but worries that some overdo it",
+   "link": "https://www.economist.com/china/2026/12/30/china-has-a-snitch-problem",
+   "section": "中国",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "The inside economics of MIT’s Banana Lounge",
+   "summary": "American innovation, by the bunch",
+   "link": "https://www.economist.com/united-states/2026/12/30/the-inside-economics-of-mits-banana-lounge",
+   "section": "美国",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Washington, DC is becoming a monument to Donald Trump’s phoney populism",
+   "summary": "Which is to say, to his elitism",
+   "link": "https://www.economist.com/united-states/2026/12/30/washington-dc-is-becoming-a-monument-to-donald-trumps-phoney-populism",
+   "section": "美国",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "The fight over MAGA staffers",
+   "summary": "The Republican Party’s identity crisis reaches its lowest rungs",
+   "link": "https://www.economist.com/united-states/2026/12/30/the-fight-over-maga-staffers",
+   "section": "美国",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "To be taken seriously, Europe needs a spirit animal",
+   "summary": "What rough beast can match America’s eagle or Russia’s bear?",
+   "link": "https://www.economist.com/europe/2026/12/30/to-be-taken-seriously-europe-needs-a-spirit-animal",
+   "section": "欧洲",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "The EU is taking aim at outside car manufacturers",
+   "summary": "But protectionism will probably backfire",
+   "link": "https://www.economist.com/europe/2026/12/30/the-eu-is-taking-aim-at-outside-car-manufacturers",
+   "section": "欧洲",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Israel’s new government will struggle to win back Europe",
+   "summary": "Anger over Gaza has permanently damaged views of the Jewish state",
+   "link": "https://www.economist.com/europe/2026/12/30/israels-new-government-will-struggle-to-win-back-europe",
+   "section": "欧洲",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Kaliningrad is peaceful, but the Kremlin wants it to be afraid",
+   "summary": "Vladimir Putin is rattling his nuclear sabre over a Russian exclave surrounded by NATO",
+   "link": "https://www.economist.com/europe/2026/12/30/kaliningrad-is-peaceful-but-the-kremlin-wants-it-to-be-afraid",
+   "section": "欧洲",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Unregulated mining in Myanmar threatens millions",
+   "summary": "Nets are catching tumour-ridden fish",
+   "link": "https://www.economist.com/asia/2026/12/30/unregulated-mining-in-myanmar-threatens-millions",
+   "section": "亚洲",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Europe’s new deforestation rules will test Asia",
+   "summary": "Malaysia’s palm-oil sustainability standard offers an answer",
+   "link": "https://www.economist.com/asia/2026/12/30/europes-new-deforestation-rules-will-test-asia",
+   "section": "亚洲",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Takaichi Sanae dials back on defence",
+   "summary": "Japan’s prime minister misses a chance to boost its security",
+   "link": "https://www.economist.com/asia/2026/12/30/takaichi-sanae-dials-back-on-defence",
+   "section": "亚洲",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Modi’s party may struggle to hold India’s most populous state",
+   "summary": "Uttar Pradesh will hold the world’s biggest election next year",
+   "link": "https://www.economist.com/asia/2026/12/30/modis-party-may-struggle-to-hold-indias-most-populous-state",
+   "section": "亚洲",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "The UN’s inability to pick a leader shows a deeper malaise",
+   "summary": "Division among its members is accelerating its descent into irrelevance",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise",
+   "section": "中东与非洲",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Riots by Hizbullah expose the weakness of Lebanon’s state",
+   "summary": "The militia is resisting attempts to disarm it",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/30/riots-by-hizbullah-expose-the-weakness-of-lebanons-state",
+   "section": "中东与非洲",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Uganda’s army chief is acting like a mobster",
+   "summary": "General Muhoozi Kainerugaba, the president’s son, seems determined to take power",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/30/ugandas-army-chief-is-acting-like-a-mobster",
+   "section": "中东与非洲",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "The Houthis are developing ambitions beyond Yemen",
+   "summary": "Recent successes have emboldened the Shia militia to challenge Saudi dominance",
+   "link": "https://www.economist.com/middle-east-and-africa/2026/12/30/the-houthis-are-developing-ambitions-beyond-yemen",
+   "section": "中东与非洲",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "What to watch this week",
+   "summary": "Three retellings that work—and one that doesn’t",
+   "link": "https://www.economist.com/culture/2026/12/30/what-to-watch-this-week",
+   "section": "文化",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "“Artificial” and the trouble with big tech on screen",
+   "summary": "What makes AI important in real life also makes it hard to dramatise",
+   "link": "https://www.economist.com/culture/2026/12/30/artificial-and-the-trouble-with-big-tech-on-screen",
+   "section": "文化",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Think the Supreme Court is too political? It used to be more so",
+   "summary": "A justice and a historian grapple with the role of America’s highest court",
+   "link": "https://www.economist.com/culture/2026/12/30/think-the-supreme-court-is-too-political-it-used-to-be-more-so",
+   "section": "文化",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Battle of the theatrelands: Broadway v the West End",
+   "summary": "Both can be dazzling. But one is in better shape than the other",
+   "link": "https://www.economist.com/culture/2026/12/30/battle-of-the-theatrelands-broadway-v-the-west-end",
+   "section": "文化",
+   "date": "2026-12-30"
+  },
+  {
    "title": "Surging electricity investment is transforming life in the global south",
-   "summary": "Its power systems are developing very differently to those of the rich world",
+   "summary": "Its power systems are developing very differently from those of the rich world",
    "link": "https://www.economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
    "section": "商业",
    "date": "2026-12-29"
@@ -203,223 +420,6 @@
    "link": "https://www.economist.com/science-and-technology/2026/12/18/do-digestifs-help-digestion",
    "section": "科技",
    "date": "2026-12-18"
-  },
-  {
-   "title": "Donald Trump’s Epstein problem isn’t going away",
-   "summary": "The meaning of a historic defeat for the president",
-   "link": "https://www.economist.com/united-states/2026/12/18/donald-trumps-epstein-problem-isnt-going-away",
-   "section": "美国",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "The best albums of 2026",
-   "summary": "Pop princesses, rockers and country singers made the year’s standout records",
-   "link": "https://www.economist.com/culture/2026/12/18/the-best-albums-of-2026",
-   "section": "文化",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "The best podcasts of 2026",
-   "summary": "They cover everything from scams and conspiracies to family history",
-   "link": "https://www.economist.com/culture/2026/12/18/the-best-podcasts-of-2026",
-   "section": "文化",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Dog owners want to ban fireworks. Maybe it’s time to ban dogs?",
-   "summary": "Animal-lovers demand a crackdown on things that cause noise, mess and injury. Very well",
-   "link": "https://www.economist.com/leaders/2026/12/17/dog-owners-want-to-ban-fireworks-maybe-its-time-to-ban-dogs",
-   "section": "社论",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Donald Trump’s schools scheme involves lots of cash, little thought",
-   "summary": "Better-designed school choice might actually work",
-   "link": "https://www.economist.com/leaders/2026/12/17/donald-trumps-schools-scheme-involves-lots-of-cash-little-thought",
-   "section": "社论",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "A rare chance to rescue Haiti from rule by gangsters",
-   "summary": "The country—and its backers—must seize it",
-   "link": "https://www.economist.com/leaders/2026/12/17/a-rare-chance-to-rescue-haiti-from-rule-by-gangsters",
-   "section": "社论",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "The Economist’s Country of the Year for 2026",
-   "summary": "And the winner is....",
-   "link": "https://www.economist.com/leaders/2026/12/17/the-economists-country-of-the-year-for-2026",
-   "section": "社论",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Are we ready for a world without work?",
-   "summary": "If the optimists are right about AI, brace yourselves",
-   "link": "https://www.economist.com/leaders/2026/12/17/are-we-ready-for-a-world-without-work",
-   "section": "社论",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "The ultimate team-bonding disaster",
-   "summary": "An independent report into a series of unfortunate incidents",
-   "link": "https://www.economist.com/business/2026/12/17/the-ultimate-team-bonding-disaster",
-   "section": "商业",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Lindt needs a new boss and a new board",
-   "summary": "At the Swiss chocolatier, Christmas cheer is in short supply",
-   "link": "https://www.economist.com/business/2026/12/17/lindt-needs-a-new-boss-and-a-new-board",
-   "section": "商业",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Everyone’s a star in China’s Hollywood",
-   "summary": "AI is turning a film-making town into a mecca for microdrama",
-   "link": "https://www.economist.com/china/2026/12/17/everyones-a-star-in-chinas-hollywood",
-   "section": "中国",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "What newcomers to Congress can learn from their predecessors",
-   "summary": "Farewell speeches being given on Capitol Hill contain clues to what matters, in the end, to Congressmen",
-   "link": "https://www.economist.com/united-states/2026/12/17/what-newcomers-to-congress-can-learn-from-their-predecessors",
-   "section": "美国",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Why some Democrats don’t want Donald Trump’s education money",
-   "summary": "Governors mull whether to join what could become America’s biggest school-choice programme",
-   "link": "https://www.economist.com/united-states/2026/12/17/why-some-democrats-dont-want-donald-trumps-education-money",
-   "section": "美国",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Europe dreams of forcing China to compromise on trade",
-   "summary": "But the China-EU deal on hybrid-car imports is probably a one-off",
-   "link": "https://www.economist.com/europe/2026/12/17/europe-dreams-of-forcing-china-to-compromise-on-trade",
-   "section": "欧洲",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "A French dessert is a study of innovation—done the European way",
-   "summary": "How “café gourmand” hit the sweet spot",
-   "link": "https://www.economist.com/europe/2026/12/17/a-french-dessert-is-a-study-of-innovation-done-the-european-way",
-   "section": "欧洲",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "The EU risks creating a protectionist bureaucratic monster",
-   "summary": "How not to halt Europe’s industrial decline",
-   "link": "https://www.economist.com/europe/2026/12/17/the-eu-risks-creating-a-protectionist-bureaucratic-monster",
-   "section": "欧洲",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Will Sheikh Hasina return to Bangladesh?",
-   "summary": "The exiled dictator is part of a high-wire three-way negotiation",
-   "link": "https://www.economist.com/asia/2026/12/17/will-sheikh-hasina-return-to-bangladesh",
-   "section": "亚洲",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Japan’s prime minister produces a feeble defence budget",
-   "summary": "Donald Trump will not be impressed",
-   "link": "https://www.economist.com/asia/2026/12/17/japans-prime-minister-produces-a-feeble-defence-budget",
-   "section": "亚洲",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Nigeria’s election preparation is a shambles",
-   "summary": "The vote will be hampered by admin chaos, tech troubles and violence",
-   "link": "https://www.economist.com/middle-east-and-africa/2026/12/17/nigerias-election-preparation-is-a-shambles",
-   "section": "中东与非洲",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Does Johannesburg’s new mayor have a plan for the city?",
-   "summary": "Even if he doesn’t, his conservative instincts play well with South African voters",
-   "link": "https://www.economist.com/middle-east-and-africa/2026/12/17/does-johannesburgs-new-mayor-have-a-plan-for-the-city",
-   "section": "中东与非洲",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "What to watch this week",
-   "summary": "Our recommendations for when you’re feeling festive—and when you’re not",
-   "link": "https://www.economist.com/culture/2026/12/17/what-to-watch-this-week",
-   "section": "文化",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "What really goes into a Christmas cracker?",
-   "summary": "The hidden meanings of a ridiculous tradition",
-   "link": "https://www.economist.com/culture/2026/12/17/what-really-goes-into-a-christmas-cracker",
-   "section": "文化",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "The war on fireworks",
-   "summary": "Police, pet-lovers and environmentalists threaten to snuff out an explosive tradition",
-   "link": "https://www.economist.com/culture/2026/12/17/the-war-on-fireworks",
-   "section": "文化",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Plot Twist newsletter: The real mystery of Agatha Christie",
-   "summary": "Andy Miller, our special correspondent, investigates the case of her disappearance",
-   "link": "https://www.economist.com/culture/2026/12/17/plot-twist-newsletter-the-real-mystery-of-agatha-christie",
-   "section": "文化",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Why nobody wants luxury stocks this Christmas",
-   "summary": "A Madison Avenue safari",
-   "link": "https://www.economist.com/business/2026/12/16/why-nobody-wants-luxury-stocks-this-christmas",
-   "section": "商业",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "The Economist Pro newsletter: A world of suffering from continually updated encryption",
-   "summary": "Kenn Cukier, our deputy executive editor, on the race between cryptographers and hackers",
-   "link": "https://www.economist.com/business/2026/12/16/the-economist-pro-newsletter-a-world-of-suffering-from-continually-updated-encryption",
-   "section": "商业",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "A newly discovered material superconducts at a record-breaking 0°C",
-   "summary": "But only under colossal amounts of pressure",
-   "link": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
-   "section": "科技",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "BepiColombo will uncover the mysteries of Mercury",
-   "summary": "There is more to the solar system’s smallest planet than meets the eye",
-   "link": "https://www.economist.com/science-and-technology/2026/12/16/bepicolombo-will-uncover-the-mysteries-of-mercury",
-   "section": "科技",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "How the Big Apple came to loathe Big Tech",
-   "summary": "New rules aimed at Amazon’s delivery system are only the latest scuffle",
-   "link": "https://www.economist.com/united-states/2026/12/16/how-the-big-apple-came-to-loathe-big-tech",
-   "section": "美国",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Disney World and the paradox at the heart of America’s economy",
-   "summary": "The park also offers a lesson in price discrimination (and a lot of fun)",
-   "link": "https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy",
-   "section": "商业",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Is Oracle betting the house on OpenAI?",
-   "summary": "Investors worry about Larry Ellison’s expensive push into cloud computing",
-   "link": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
-   "section": "商业",
-   "date": "2026-12-15"
   }
  ]
 }
