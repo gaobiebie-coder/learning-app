@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-31 02:41 UTC",
+ "updated": "2027-01-01 02:43 UTC",
  "articles": [
+  {
+   "title": "How to keep your new-year resolutions",
+   "summary": "Count repetitions, forget about perfect streaks and try to enjoy yourself",
+   "link": "https://www.economist.com/science-and-technology/2026/12/31/how-to-keep-your-new-year-resolutions",
+   "section": "科技",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "A joke on Vladimir Putin’s Russia is the funniest New Year meme",
+   "summary": "Please line up to be killed",
+   "link": "https://www.economist.com/europe/2026/12/31/a-joke-on-vladimir-putins-russia-is-the-funniest-new-year-meme",
+   "section": "欧洲",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Seven self-help books that are actually helpful",
+   "summary": "Lessons on life, death, career development and how to achieve happiness",
+   "link": "https://www.economist.com/culture/2026/12/31/seven-self-help-books-that-are-actually-helpful",
+   "section": "文化",
+   "date": "2026-12-31"
+  },
   {
    "title": "Poor countries are no longer starved of energy",
    "summary": "Thank cheap renewables and free enterprise",
@@ -188,6 +209,13 @@
    "summary": "Recent successes have emboldened the Shia militia to challenge Saudi dominance",
    "link": "https://www.economist.com/middle-east-and-africa/2026/12/30/the-houthis-are-developing-ambitions-beyond-yemen",
    "section": "中东与非洲",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "The UN’s inability to pick a leader shows a deeper malaise",
+   "summary": "Division among its members is accelerating its descent into irrelevance",
+   "link": "https://www.economist.com/international/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise",
+   "section": "国际",
    "date": "2026-12-30"
   },
   {
@@ -392,34 +420,6 @@
    "link": "https://www.economist.com/international/2026/12/21/the-war-room-newsletter-your-questions-answered",
    "section": "国际",
    "date": "2026-12-21"
-  },
-  {
-   "title": "Private firms are becoming the face of China’s global project",
-   "summary": "Non-state enterprises are extending Xi Jinping’s signature “belt and road”",
-   "link": "https://www.economist.com/china/2026/12/20/private-firms-are-becoming-the-face-of-chinas-global-project",
-   "section": "中国",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Young Republicans aren’t sold on J.D. Vance",
-   "summary": "The fight over the post-Trump Republican Party is well under way",
-   "link": "https://www.economist.com/united-states/2026/12/20/young-republicans-arent-sold-on-jd-vance",
-   "section": "美国",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Checks and Balance newsletter: Ski school for senators",
-   "summary": "Charlotte Howard, our US editor, on what lawmakers can learn from a family trip to the slopes",
-   "link": "https://www.economist.com/united-states/2026/12/19/checks-and-balance-newsletter-ski-school-for-senators",
-   "section": "美国",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Do digestifs help digestion?",
-   "summary": "They might—were it not for the alcohol",
-   "link": "https://www.economist.com/science-and-technology/2026/12/18/do-digestifs-help-digestion",
-   "section": "科技",
-   "date": "2026-12-18"
   }
  ]
 }
